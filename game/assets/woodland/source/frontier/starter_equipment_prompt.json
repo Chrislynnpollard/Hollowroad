@@ -1,0 +1,6 @@
+{
+  "tool": "built-in image_gen",
+  "use_case": "stylized-concept",
+  "prompt": "Create a transparent 4x2 sprite sheet for a tiny 16-bit woodland RPG. Columns: rough wood club, leather sling with stone, carved wood staff, bark-and-wicker buckler. Top row is isolated inventory icons; bottom row is compact held versions. No characters, hands, labels, metal, glow, overlap, shared shadows, antialiasing, or watermark.",
+  "output": "starter_equipment_source.png"
+}

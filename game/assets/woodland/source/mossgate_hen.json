@@ -1,0 +1,6 @@
+{
+  "name": "Mossgate hen",
+  "size": [28, 28],
+  "pivot": [14, 26],
+  "palette_replacements": {"57": 55, "60": 54, "59": 58, "52": 56}
+}

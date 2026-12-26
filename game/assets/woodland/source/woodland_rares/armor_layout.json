@@ -1,0 +1,35 @@
+[
+  [
+    "item_runestitched_hood",
+    "equip_runestitched_hood_north_idle",
+    "equip_runestitched_hood_north_action",
+    "equip_runestitched_hood_east_idle",
+    "equip_runestitched_hood_east_action",
+    "equip_runestitched_hood_south_idle",
+    "equip_runestitched_hood_south_action",
+    "equip_runestitched_hood_west_idle",
+    "equip_runestitched_hood_west_action"
+  ],
+  [
+    "item_runekeeper_vestments",
+    "equip_runekeeper_vestments_north_idle",
+    "equip_runekeeper_vestments_north_action",
+    "equip_runekeeper_vestments_east_idle",
+    "equip_runekeeper_vestments_east_action",
+    "equip_runekeeper_vestments_south_idle",
+    "equip_runekeeper_vestments_south_action",
+    "equip_runekeeper_vestments_west_idle",
+    "equip_runekeeper_vestments_west_action"
+  ],
+  [
+    "cloth_pants_3",
+    "equip_cloth_pants_3_north_idle",
+    "equip_cloth_pants_3_north_action",
+    "equip_cloth_pants_3_east_idle",
+    "equip_cloth_pants_3_east_action",
+    "equip_cloth_pants_3_south_idle",
+    "equip_cloth_pants_3_south_action",
+    "equip_cloth_pants_3_west_idle",
+    "equip_cloth_pants_3_west_action"
+  ]
+]

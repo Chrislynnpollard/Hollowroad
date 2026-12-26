@@ -1,0 +1,16 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "transparent_background": true,
+  "assets": [
+    {
+      "output": "fence_broken_upright_source.png",
+      "reference": "../rgb565/fence_broken.idx8 (decoded and enlarged 10x)",
+      "prompt": "Use case: precise-object-edit. Game prop sprite variant. Reference image is the existing horizontal broken wooden fence of a tiny top-down woodland RPG, magnified 10x from 40x24 pixels. Create ONE matching wooden broken fence section oriented along the north-south ground direction, receding into the scene: near post bottom-right, far post top-left, two sagging broken rails connect them. Both fence posts must remain upright vertically on screen, never rotate posts sideways. The ground axis is steep diagonal upper-left to lower-right, about 65 degrees from horizontal. Same aged brown rough timber, small moss tufts, dark pixel outline, top-left muted daylight, chunky hand drawn pixel art. Native intended canvas 28 wide x 40 high pixels; use a very simple clean silhouette that survives shrinking to that size. Transparent background, isolated single fence, no scenery, no text or frame, no ground tile. Preserve the reference's restrained dull earth palette and primitive construction. Not a photoreal image, not a whole fence enclosure."
+    },
+    {
+      "output": "fallen_log_upright_source.png",
+      "reference": "../rgb565/fallen_log.idx8 (decoded and enlarged 10x)",
+      "prompt": "Use case: precise-object-edit. Asset type: one tiny woodland game prop sprite. Reference is an existing fallen log sprite magnified from 40x24 pixels. Create a matching FALLEN LOG lying along a steep north-south ground direction, long axis upper-left to lower-right about 65 degrees clockwise from horizontal. It lies flat on the ground, not an upright stump. Near splintered cut end at bottom-right and narrow far broken end at top-left. Rough old brown timber bark with two short snapped branch stubs and restrained moss. Top-down three-quarter RPG view, chunky low-resolution pixel art, dark edge pixels, muted brown/olive palette and same dim top-left daylight as the reference. Intended native canvas is 24 wide x 40 high pixels; simple readable silhouette, no thin fussy detail. One isolated log only on genuine transparent background; no grass patch, no labels, no surrounding scenery, no other props. Preserve reference material and drawing style; change its ground orientation."
+    }
+  ]
+}

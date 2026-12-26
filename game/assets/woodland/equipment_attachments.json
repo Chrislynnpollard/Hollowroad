@@ -1,0 +1,334 @@
+{
+  "directions": [
+    "north",
+    "east",
+    "south",
+    "west"
+  ],
+  "poses": [
+    "idle",
+    "action"
+  ],
+  "main_hand": [
+    [
+      [
+        8,
+        -9
+      ],
+      [
+        4,
+        -9
+      ],
+      [
+        -8,
+        -9
+      ],
+      [
+        -6,
+        -9
+      ]
+    ],
+    [
+      [
+        12,
+        -18
+      ],
+      [
+        12,
+        -19
+      ],
+      [
+        -11,
+        -18
+      ],
+      [
+        -12,
+        -18
+      ]
+    ]
+  ],
+  "off_hand": [
+    [
+      [
+        -11,
+        -10
+      ],
+      [
+        -4,
+        -13
+      ],
+      [
+        8,
+        -10
+      ],
+      [
+        2,
+        -12
+      ]
+    ],
+    [
+      [
+        -11,
+        -11
+      ],
+      [
+        -6,
+        -12
+      ],
+      [
+        9,
+        -11
+      ],
+      [
+        7,
+        -12
+      ]
+    ]
+  ],
+  "weapon_mirror": [
+    false,
+    false,
+    true,
+    true
+  ],
+  "shield_mirror": [
+    true,
+    false,
+    false,
+    true
+  ],
+  "grips": {
+    "equip_sword_club": [
+      10,
+      12
+    ],
+    "equip_bow_sling": [
+      5,
+      8
+    ],
+    "equip_staff_carved_staff": [
+      4,
+      12
+    ],
+    "equip_shield_bark_buckler": [
+      8,
+      8
+    ],
+    "equip_sword_chipped": [
+      3,
+      12
+    ],
+    "equip_sword_short": [
+      3,
+      12
+    ],
+    "equip_sword_steel": [
+      3,
+      12
+    ],
+    "equip_sword_knight": [
+      3,
+      12
+    ],
+    "equip_sword_runed": [
+      3,
+      12
+    ],
+    "equip_shield_wood": [
+      8,
+      8
+    ],
+    "equip_shield_iron": [
+      8,
+      8
+    ],
+    "equip_shield_steel": [
+      8,
+      8
+    ],
+    "equip_shield_tower": [
+      8,
+      8
+    ],
+    "equip_shield_runed": [
+      8,
+      8
+    ],
+    "equip_bow_hunting": [
+      5,
+      8
+    ],
+    "equip_bow_reinforced": [
+      5,
+      8
+    ],
+    "equip_bow_yew": [
+      5,
+      8
+    ],
+    "equip_bow_war": [
+      5,
+      8
+    ],
+    "equip_bow_runed": [
+      5,
+      8
+    ],
+    "equip_staff_oak": [
+      3,
+      11
+    ],
+    "equip_staff_runed": [
+      3,
+      11
+    ],
+    "equip_staff_elder": [
+      3,
+      11
+    ],
+    "equip_staff_teal": [
+      3,
+      11
+    ],
+    "equip_staff_archmage": [
+      3,
+      11
+    ],
+    "equip_axe_wood": [
+      4,
+      11
+    ],
+    "equip_rare_mosswatch_fangblade": [
+      3,
+      12
+    ],
+    "equip_rare_waystone_longbow": [
+      5,
+      8
+    ],
+    "equip_rare_bramblethorn_staff": [
+      4,
+      11
+    ],
+    "equip_rare_stonebloom_axe": [
+      5,
+      11
+    ],
+    "equip_rare_ivory_goreblade": [
+      11,
+      15
+    ],
+    "equip_bramble_spear": [
+      4,
+      24
+    ],
+    "equip_rustguard_sabre": [
+      3,
+      12
+    ],
+    "equip_quarry_cleaver": [
+      3,
+      12
+    ],
+    "equip_dawnsteel_longsword": [
+      3,
+      12
+    ],
+    "equip_ash_shortbow": [
+      5,
+      8
+    ],
+    "equip_horn_recurve": [
+      5,
+      8
+    ],
+    "equip_moonstring_longbow": [
+      5,
+      8
+    ],
+    "equip_emberwood_wand": [
+      3,
+      11
+    ],
+    "equip_amberfocus_staff": [
+      3,
+      11
+    ],
+    "equip_astral_crook": [
+      3,
+      11
+    ],
+    "equip_tinleaf_dirk": [
+      3,
+      12
+    ],
+    "equip_rivet_mace": [
+      3,
+      12
+    ],
+    "equip_copperthorn_sabre": [
+      3,
+      12
+    ],
+    "equip_reedwhistle_bow": [
+      5,
+      8
+    ],
+    "equip_briarhook_bow": [
+      5,
+      8
+    ],
+    "equip_foxtrail_recurve": [
+      5,
+      8
+    ],
+    "equip_dewdrop_wand": [
+      3,
+      11
+    ],
+    "equip_cinderbud_staff": [
+      3,
+      11
+    ],
+    "equip_glowcap_crook": [
+      4,
+      11
+    ],
+    "equip_needlebark_knife": [
+      3,
+      12
+    ],
+    "equip_pebblehead_hammer": [
+      3,
+      12
+    ],
+    "equip_rainsteel_cutlass": [
+      3,
+      11
+    ],
+    "equip_willowisp_bow": [
+      5,
+      8
+    ],
+    "equip_staghorn_bow": [
+      5,
+      8
+    ],
+    "equip_sedge_recurve": [
+      5,
+      8
+    ],
+    "equip_acorn_wand": [
+      7,
+      11
+    ],
+    "equip_flintroot_staff": [
+      8,
+      11
+    ],
+    "equip_mistglass_crook": [
+      7,
+      11
+    ]
+  }
+}

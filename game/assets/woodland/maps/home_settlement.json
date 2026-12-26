@@ -1,0 +1,431 @@
+{
+  "notes": "T0-only settlement dressing. Tile-space polygons retain road tiles. Prop IDs preserve shared runtime/cache slots. Edges stay on the shared field layout.",
+  "clearings": [
+    {
+      "ground": 20,
+      "polygon": [
+        [
+          14,
+          11
+        ],
+        [
+          18,
+          11
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          23,
+          18
+        ],
+        [
+          22,
+          20
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          15
+        ]
+      ]
+    },
+    {
+      "ground": 20,
+      "polygon": [
+        [
+          17,
+          21
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          17,
+          24
+        ],
+        [
+          16,
+          23
+        ]
+      ]
+    },
+    {
+      "ground": 3,
+      "polygon": [
+        [
+          10,
+          20
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          14,
+          21
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          13,
+          24
+        ],
+        [
+          11,
+          23
+        ]
+      ]
+    },
+    {
+      "ground": 20,
+      "polygon": [
+        [
+          34,
+          12
+        ],
+        [
+          36,
+          12
+        ],
+        [
+          37,
+          13
+        ],
+        [
+          36,
+          15
+        ],
+        [
+          34,
+          15
+        ],
+        [
+          33,
+          14
+        ]
+      ]
+    },
+    {
+      "ground": 20,
+      "polygon": [
+        [
+          34,
+          42
+        ],
+        [
+          36,
+          42
+        ],
+        [
+          37,
+          43
+        ],
+        [
+          36,
+          44
+        ],
+        [
+          34,
+          44
+        ],
+        [
+          33,
+          43
+        ]
+      ]
+    }
+  ],
+  "road_paths": [
+    [
+      [
+        16,
+        19
+      ],
+      [
+        20,
+        19
+      ]
+    ]
+  ],
+  "worn_paths": [
+    [
+      [
+        12,
+        22
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        14,
+        20
+      ],
+      [
+        15,
+        20
+      ]
+    ]
+  ],
+  "props": [
+    {
+      "id": "prop_020",
+      "asset": "fir_dense_a",
+      "x": 344,
+      "y": 152
+    },
+    {
+      "id": "prop_021",
+      "asset": "fir_dense",
+      "x": 380,
+      "y": 168
+    },
+    {
+      "id": "prop_027",
+      "asset": "fir_dense_a",
+      "x": 360,
+      "y": 196
+    },
+    {
+      "id": "prop_028",
+      "asset": "fir_dense_b",
+      "x": 400,
+      "y": 200
+    },
+    {
+      "id": "prop_029",
+      "asset": "fir_dense",
+      "x": 416,
+      "y": 176
+    },
+    {
+      "id": "prop_035",
+      "asset": "fern_patch",
+      "x": 400,
+      "y": 280
+    },
+    {
+      "id": "prop_036",
+      "asset": "fir_sparse_a",
+      "x": 392,
+      "y": 224
+    },
+    {
+      "id": "prop_039",
+      "asset": "fence_broken",
+      "x": 332,
+      "y": 248
+    },
+    {
+      "id": "prop_040",
+      "asset": "fence_broken_reverse",
+      "x": 372,
+      "y": 248
+    },
+    {
+      "id": "prop_048",
+      "asset": "stump",
+      "x": 356,
+      "y": 288
+    },
+    {
+      "id": "prop_049",
+      "asset": "fir_sparse_a",
+      "x": 404,
+      "y": 304
+    },
+    {
+      "id": "prop_059",
+      "asset": "apple_tree",
+      "x": 184,
+      "y": 332
+    },
+    {
+      "id": "prop_060",
+      "asset": "stump",
+      "x": 240,
+      "y": 320
+    },
+    {
+      "id": "prop_063",
+      "asset": "apple_tree",
+      "x": 224,
+      "y": 368
+    },
+    {
+      "id": "prop_068",
+      "asset": "boulder_moss",
+      "x": 160,
+      "y": 384
+    },
+    {
+      "id": "prop_070",
+      "asset": "fence_broken_nw_se",
+      "x": 248,
+      "y": 400
+    },
+    {
+      "id": "prop_071",
+      "asset": "fence_broken",
+      "x": 288,
+      "y": 400
+    },
+    {
+      "id": "prop_072",
+      "asset": "fence_broken_ne_sw",
+      "x": 368,
+      "y": 400
+    },
+    {
+      "id": "prop_073",
+      "asset": "birch_sapling",
+      "x": 416,
+      "y": 392
+    },
+    {
+      "id": "prop_078",
+      "asset": "fir_dense",
+      "x": 304,
+      "y": 440
+    },
+    {
+      "id": "prop_004",
+      "asset": "fallen_log_nw_se",
+      "x": 594,
+      "y": 232
+    },
+    {
+      "id": "prop_084",
+      "asset": "frontier_kitchen_garden",
+      "x": 170,
+      "y": 440
+    },
+    {
+      "id": "prop_092",
+      "asset": "frontier_haystack",
+      "x": 420,
+      "y": 420
+    },
+    {
+      "id": "prop_093",
+      "asset": "frontier_handcart",
+      "x": 460,
+      "y": 430
+    }
+  ],
+  "remove_roads": [
+    [
+      16,
+      21
+    ],
+    [
+      17,
+      21
+    ],
+    [
+      18,
+      21
+    ],
+    [
+      19,
+      21
+    ]
+  ],
+  "normal_tree_slots": [
+    "prop_027", "prop_079", "prop_078", "prop_012", "prop_020", "prop_028",
+    "prop_021", "prop_089", "prop_044", "prop_029", "prop_062", "prop_010",
+    "prop_057", "prop_046", "prop_053", "prop_023", "prop_025", "prop_024"
+  ],
+  "forest_layout": {
+    "identity": "Sheltered home orchard, open southern commons, and northern timber edge",
+    "seed": 19,
+    "trees": 65,
+    "groves": [
+      [
+        150,
+        130,
+        110,
+        75
+      ],
+      [
+        490,
+        165,
+        160,
+        85
+      ],
+      [
+        650,
+        470,
+        65,
+        160
+      ]
+    ],
+    "clearings": [
+      [
+        290,
+        345,
+        155,
+        145
+      ],
+      [
+        320,
+        565,
+        170,
+        95
+      ]
+    ],
+    "species": [
+      "fir_dense_a",
+      "fir_sparse",
+      "birch_sapling_a"
+    ]
+  }
+}

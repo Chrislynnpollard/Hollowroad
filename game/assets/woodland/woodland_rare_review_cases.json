@@ -1,0 +1,422 @@
+[
+  {
+    "name": "needlebark_knife",
+    "options": {
+      "weapon": "equip_needlebark_knife"
+    }
+  },
+  {
+    "name": "needlebark_knife_fernweave",
+    "options": {
+      "head_item": "fernweave_hood",
+      "chest_item": "fernweave_jacket",
+      "legs_item": "fernweave_leggings",
+      "weapon": "equip_needlebark_knife",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "needlebark_knife_stonepatch",
+    "options": {
+      "head_item": "stonepatch_coif",
+      "chest_item": "stonepatch_jacket",
+      "legs_item": "stonepatch_leggings",
+      "weapon": "equip_needlebark_knife",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "needlebark_knife_rainthread",
+    "options": {
+      "head_item": "rainthread_hood",
+      "chest_item": "rainthread_robes",
+      "legs_item": "rainthread_leggings",
+      "weapon": "equip_needlebark_knife",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "pebblehead_hammer",
+    "options": {
+      "weapon": "equip_pebblehead_hammer"
+    }
+  },
+  {
+    "name": "pebblehead_hammer_fernweave",
+    "options": {
+      "head_item": "fernweave_hood",
+      "chest_item": "fernweave_jacket",
+      "legs_item": "fernweave_leggings",
+      "weapon": "equip_pebblehead_hammer",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "pebblehead_hammer_stonepatch",
+    "options": {
+      "head_item": "stonepatch_coif",
+      "chest_item": "stonepatch_jacket",
+      "legs_item": "stonepatch_leggings",
+      "weapon": "equip_pebblehead_hammer",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "pebblehead_hammer_rainthread",
+    "options": {
+      "head_item": "rainthread_hood",
+      "chest_item": "rainthread_robes",
+      "legs_item": "rainthread_leggings",
+      "weapon": "equip_pebblehead_hammer",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "rainsteel_cutlass",
+    "options": {
+      "weapon": "equip_rainsteel_cutlass"
+    }
+  },
+  {
+    "name": "rainsteel_cutlass_fernweave",
+    "options": {
+      "head_item": "fernweave_hood",
+      "chest_item": "fernweave_jacket",
+      "legs_item": "fernweave_leggings",
+      "weapon": "equip_rainsteel_cutlass",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "rainsteel_cutlass_stonepatch",
+    "options": {
+      "head_item": "stonepatch_coif",
+      "chest_item": "stonepatch_jacket",
+      "legs_item": "stonepatch_leggings",
+      "weapon": "equip_rainsteel_cutlass",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "rainsteel_cutlass_rainthread",
+    "options": {
+      "head_item": "rainthread_hood",
+      "chest_item": "rainthread_robes",
+      "legs_item": "rainthread_leggings",
+      "weapon": "equip_rainsteel_cutlass",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "willowisp_bow",
+    "options": {
+      "weapon": "equip_willowisp_bow"
+    }
+  },
+  {
+    "name": "willowisp_bow_fernweave",
+    "options": {
+      "head_item": "fernweave_hood",
+      "chest_item": "fernweave_jacket",
+      "legs_item": "fernweave_leggings",
+      "weapon": "equip_willowisp_bow"
+    }
+  },
+  {
+    "name": "willowisp_bow_stonepatch",
+    "options": {
+      "head_item": "stonepatch_coif",
+      "chest_item": "stonepatch_jacket",
+      "legs_item": "stonepatch_leggings",
+      "weapon": "equip_willowisp_bow"
+    }
+  },
+  {
+    "name": "willowisp_bow_rainthread",
+    "options": {
+      "head_item": "rainthread_hood",
+      "chest_item": "rainthread_robes",
+      "legs_item": "rainthread_leggings",
+      "weapon": "equip_willowisp_bow"
+    }
+  },
+  {
+    "name": "staghorn_bow",
+    "options": {
+      "weapon": "equip_staghorn_bow"
+    }
+  },
+  {
+    "name": "staghorn_bow_fernweave",
+    "options": {
+      "head_item": "fernweave_hood",
+      "chest_item": "fernweave_jacket",
+      "legs_item": "fernweave_leggings",
+      "weapon": "equip_staghorn_bow"
+    }
+  },
+  {
+    "name": "staghorn_bow_stonepatch",
+    "options": {
+      "head_item": "stonepatch_coif",
+      "chest_item": "stonepatch_jacket",
+      "legs_item": "stonepatch_leggings",
+      "weapon": "equip_staghorn_bow"
+    }
+  },
+  {
+    "name": "staghorn_bow_rainthread",
+    "options": {
+      "head_item": "rainthread_hood",
+      "chest_item": "rainthread_robes",
+      "legs_item": "rainthread_leggings",
+      "weapon": "equip_staghorn_bow"
+    }
+  },
+  {
+    "name": "sedge_recurve",
+    "options": {
+      "weapon": "equip_sedge_recurve"
+    }
+  },
+  {
+    "name": "sedge_recurve_fernweave",
+    "options": {
+      "head_item": "fernweave_hood",
+      "chest_item": "fernweave_jacket",
+      "legs_item": "fernweave_leggings",
+      "weapon": "equip_sedge_recurve"
+    }
+  },
+  {
+    "name": "sedge_recurve_stonepatch",
+    "options": {
+      "head_item": "stonepatch_coif",
+      "chest_item": "stonepatch_jacket",
+      "legs_item": "stonepatch_leggings",
+      "weapon": "equip_sedge_recurve"
+    }
+  },
+  {
+    "name": "sedge_recurve_rainthread",
+    "options": {
+      "head_item": "rainthread_hood",
+      "chest_item": "rainthread_robes",
+      "legs_item": "rainthread_leggings",
+      "weapon": "equip_sedge_recurve"
+    }
+  },
+  {
+    "name": "acorn_wand",
+    "options": {
+      "weapon": "equip_acorn_wand"
+    }
+  },
+  {
+    "name": "acorn_wand_fernweave",
+    "options": {
+      "head_item": "fernweave_hood",
+      "chest_item": "fernweave_jacket",
+      "legs_item": "fernweave_leggings",
+      "weapon": "equip_acorn_wand"
+    }
+  },
+  {
+    "name": "acorn_wand_stonepatch",
+    "options": {
+      "head_item": "stonepatch_coif",
+      "chest_item": "stonepatch_jacket",
+      "legs_item": "stonepatch_leggings",
+      "weapon": "equip_acorn_wand"
+    }
+  },
+  {
+    "name": "acorn_wand_rainthread",
+    "options": {
+      "head_item": "rainthread_hood",
+      "chest_item": "rainthread_robes",
+      "legs_item": "rainthread_leggings",
+      "weapon": "equip_acorn_wand"
+    }
+  },
+  {
+    "name": "flintroot_staff",
+    "options": {
+      "weapon": "equip_flintroot_staff"
+    }
+  },
+  {
+    "name": "flintroot_staff_fernweave",
+    "options": {
+      "head_item": "fernweave_hood",
+      "chest_item": "fernweave_jacket",
+      "legs_item": "fernweave_leggings",
+      "weapon": "equip_flintroot_staff"
+    }
+  },
+  {
+    "name": "flintroot_staff_stonepatch",
+    "options": {
+      "head_item": "stonepatch_coif",
+      "chest_item": "stonepatch_jacket",
+      "legs_item": "stonepatch_leggings",
+      "weapon": "equip_flintroot_staff"
+    }
+  },
+  {
+    "name": "flintroot_staff_rainthread",
+    "options": {
+      "head_item": "rainthread_hood",
+      "chest_item": "rainthread_robes",
+      "legs_item": "rainthread_leggings",
+      "weapon": "equip_flintroot_staff"
+    }
+  },
+  {
+    "name": "mistglass_crook",
+    "options": {
+      "weapon": "equip_mistglass_crook"
+    }
+  },
+  {
+    "name": "mistglass_crook_fernweave",
+    "options": {
+      "head_item": "fernweave_hood",
+      "chest_item": "fernweave_jacket",
+      "legs_item": "fernweave_leggings",
+      "weapon": "equip_mistglass_crook"
+    }
+  },
+  {
+    "name": "mistglass_crook_stonepatch",
+    "options": {
+      "head_item": "stonepatch_coif",
+      "chest_item": "stonepatch_jacket",
+      "legs_item": "stonepatch_leggings",
+      "weapon": "equip_mistglass_crook"
+    }
+  },
+  {
+    "name": "mistglass_crook_rainthread",
+    "options": {
+      "head_item": "rainthread_hood",
+      "chest_item": "rainthread_robes",
+      "legs_item": "rainthread_leggings",
+      "weapon": "equip_mistglass_crook"
+    }
+  },
+  {
+    "name": "fernweave",
+    "options": {
+      "head_item": "fernweave_hood",
+      "chest_item": "fernweave_jacket",
+      "legs_item": "fernweave_leggings"
+    }
+  },
+  {
+    "name": "fernweave_hood_mixed",
+    "options": {
+      "head_item": "fernweave_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "fernweave_jacket_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "fernweave_jacket",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "fernweave_leggings_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "fernweave_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "stonepatch",
+    "options": {
+      "head_item": "stonepatch_coif",
+      "chest_item": "stonepatch_jacket",
+      "legs_item": "stonepatch_leggings"
+    }
+  },
+  {
+    "name": "stonepatch_coif_mixed",
+    "options": {
+      "head_item": "stonepatch_coif",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "stonepatch_jacket_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "stonepatch_jacket",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "stonepatch_leggings_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "stonepatch_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "rainthread",
+    "options": {
+      "head_item": "rainthread_hood",
+      "chest_item": "rainthread_robes",
+      "legs_item": "rainthread_leggings"
+    }
+  },
+  {
+    "name": "rainthread_hood_mixed",
+    "options": {
+      "head_item": "rainthread_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "rainthread_robes_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "rainthread_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "rainthread_leggings_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "rainthread_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  }
+]

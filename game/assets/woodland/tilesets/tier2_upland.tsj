@@ -1,0 +1,272 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "tiledversion": "1.11.2",
+  "name": "tier2_upland",
+  "tilewidth": 16,
+  "tileheight": 16,
+  "tilecount": 24,
+  "columns": 8,
+  "image": "../atlases/tier2_upland.png",
+  "imagewidth": 128,
+  "imageheight": 48,
+  "properties": [
+    {
+      "name": "biome_tier",
+      "type": "int",
+      "value": 2
+    },
+    {
+      "name": "chunk_ring_rule",
+      "type": "string",
+      "value": "max(abs(x),abs(y)) == 2"
+    },
+    {
+      "name": "road_contract",
+      "type": "string",
+      "value": "N=1,E=2,S=4,W=8; mouths pixels 4..11"
+    }
+  ],
+  "tiles": [
+    {
+      "id": 4,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 1
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 2
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 3
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 4
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 5
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 6
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 7
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 8
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 9
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 10
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 11
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 12
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 13
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 14
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "properties": [
+        {
+          "name": "road_mask",
+          "type": "int",
+          "value": 15
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "road"
+        }
+      ]
+    }
+  ]
+}

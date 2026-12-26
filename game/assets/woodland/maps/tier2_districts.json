@@ -1,0 +1,1870 @@
+{
+  "cairnwatch_hollow": {
+    "chunk": [
+      -2,
+      -2
+    ],
+    "source_map": "mosswatch_hollow",
+    "theme": "cairn_field",
+    "windpine_share": 4,
+    "patches": [
+      [
+        480,
+        400,
+        120,
+        96,
+        21
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        480,
+        400,
+        100,
+        80,
+        21
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        29,
+        33
+      ],
+      [
+        29,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 440,
+        "y": 368
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 520,
+        "y": 376
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 440,
+        "y": 424
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 520,
+        "y": 424
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 11
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level_bonus": 10
+      },
+      {
+        "slot": 2,
+        "enemy": "slateback_wolf",
+        "level_bonus": 10
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level_bonus": 11
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 11
+      },
+      {
+        "slot": 5,
+        "enemy": "carrion_hawk",
+        "level_bonus": 10
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level_bonus": 10
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level_bonus": 10
+      }
+    ]
+  },
+  "windpine_ascent": {
+    "chunk": [
+      -1,
+      -2
+    ],
+    "source_map": "mosswatch_hollow",
+    "theme": "windpine_ridge",
+    "windpine_share": 8,
+    "patches": [
+      [
+        184,
+        528,
+        120,
+        96,
+        20
+      ],
+      [
+        600,
+        552,
+        88,
+        104,
+        22
+      ]
+    ],
+    "open_glades": [
+      [
+        184,
+        528,
+        100,
+        80,
+        20
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        30,
+        33
+      ],
+      [
+        30,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 144,
+        "y": 496
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 224,
+        "y": 504
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 144,
+        "y": 552
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 224,
+        "y": 552
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 11
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level_bonus": 11
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 12
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level_bonus": 11
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 12
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 10
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level_bonus": 12
+      }
+    ]
+  },
+  "slateback_reach": {
+    "chunk": [
+      0,
+      -2
+    ],
+    "source_map": "oldwood_approach",
+    "theme": "slate_grove",
+    "windpine_share": 4,
+    "patches": [
+      [
+        488,
+        448,
+        120,
+        96,
+        21
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        488,
+        448,
+        100,
+        80,
+        21
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        31,
+        33
+      ],
+      [
+        31,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 448,
+        "y": 416
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 528,
+        "y": 424
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 448,
+        "y": 472
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 528,
+        "y": 472
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 11
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level_bonus": 11
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 12
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level_bonus": 11
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      },
+      {
+        "slot": 5,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 12
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 10
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      }
+    ]
+  },
+  "broken_cairns": {
+    "chunk": [
+      1,
+      -2
+    ],
+    "source_map": "waystone_grove",
+    "theme": "runestone_shelf",
+    "windpine_share": 4,
+    "patches": [
+      [
+        456,
+        216,
+        120,
+        96,
+        21
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        456,
+        216,
+        100,
+        80,
+        21
+      ]
+    ],
+    "spur": [
+      [
+        23,
+        19
+      ],
+      [
+        26,
+        19
+      ],
+      [
+        26,
+        22
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 416,
+        "y": 184
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 496,
+        "y": 192
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 416,
+        "y": 240
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 496,
+        "y": 240
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 11
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level_bonus": 11
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level_bonus": 12
+      },
+      {
+        "slot": 3,
+        "enemy": "slateback_wolf",
+        "level_bonus": 11
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 12
+      },
+      {
+        "slot": 5,
+        "enemy": "burrow_crab",
+        "level_bonus": 12
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 10
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      }
+    ]
+  },
+  "stonehorn_crown": {
+    "chunk": [
+      2,
+      -2
+    ],
+    "source_map": "waystone_grove",
+    "theme": "cairn_field",
+    "windpine_share": 4,
+    "patches": [
+      [
+        520,
+        536,
+        120,
+        96,
+        21
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        520,
+        536,
+        100,
+        80,
+        21
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        30,
+        33
+      ],
+      [
+        30,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 480,
+        "y": 504
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 560,
+        "y": 512
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 480,
+        "y": 560
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 560,
+        "y": 560
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 10
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level_bonus": 11
+      },
+      {
+        "slot": 2,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level_bonus": 10
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 11
+      },
+      {
+        "slot": 5,
+        "enemy": "carrion_hawk",
+        "level_bonus": 12
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level_bonus": 10
+      },
+      {
+        "slot": 7,
+        "enemy": "white_tusk",
+        "level_bonus": 10
+      }
+    ]
+  },
+  "highroot_shelf": {
+    "chunk": [
+      -2,
+      -1
+    ],
+    "source_map": "mosswatch_hollow",
+    "theme": "windpine_ridge",
+    "windpine_share": 8,
+    "patches": [
+      [
+        184,
+        480,
+        120,
+        96,
+        20
+      ],
+      [
+        600,
+        552,
+        88,
+        104,
+        22
+      ]
+    ],
+    "open_glades": [
+      [
+        184,
+        480,
+        100,
+        80,
+        20
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        31,
+        33
+      ],
+      [
+        31,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 144,
+        "y": 448
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 224,
+        "y": 456
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 144,
+        "y": 504
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 224,
+        "y": 504
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 12
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level_bonus": 10
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 10
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level_bonus": 12
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 11
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level_bonus": 10
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 11
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level_bonus": 10
+      }
+    ]
+  },
+  "sagewater_hollow": {
+    "chunk": [
+      2,
+      -1
+    ],
+    "source_map": "waystone_grove",
+    "theme": "spring_hollow",
+    "windpine_share": 4,
+    "patches": [
+      [
+        496,
+        488,
+        120,
+        96,
+        22
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        496,
+        488,
+        100,
+        80,
+        22
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        29,
+        33
+      ],
+      [
+        29,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 456,
+        "y": 456
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 536,
+        "y": 464
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 456,
+        "y": 512
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 536,
+        "y": 512
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 10
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level_bonus": 12
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level_bonus": 12
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 10
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 11
+      },
+      {
+        "slot": 5,
+        "enemy": "mossback_toad",
+        "level_bonus": 12
+      },
+      {
+        "slot": 6,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 11
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level_bonus": 12
+      }
+    ]
+  },
+  "rivenstone_pass": {
+    "chunk": [
+      -2,
+      0
+    ],
+    "source_map": "rootbound_trail",
+    "theme": "runestone_shelf",
+    "windpine_share": 4,
+    "patches": [
+      [
+        456,
+        424,
+        120,
+        96,
+        21
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        456,
+        424,
+        100,
+        80,
+        21
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        30,
+        33
+      ],
+      [
+        30,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 416,
+        "y": 392
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 496,
+        "y": 400
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 416,
+        "y": 448
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 496,
+        "y": 448
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 12
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level_bonus": 10
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level_bonus": 10
+      },
+      {
+        "slot": 3,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 11
+      },
+      {
+        "slot": 5,
+        "enemy": "burrow_crab",
+        "level_bonus": 10
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 11
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level_bonus": 10
+      }
+    ]
+  },
+  "eastern_scree": {
+    "chunk": [
+      2,
+      0
+    ],
+    "source_map": "fernwater_crossing",
+    "theme": "slate_grove",
+    "windpine_share": 4,
+    "patches": [
+      [
+        536,
+        552,
+        120,
+        96,
+        21
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        536,
+        552,
+        100,
+        80,
+        21
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        31,
+        33
+      ],
+      [
+        31,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 496,
+        "y": 520
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 576,
+        "y": 528
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 496,
+        "y": 576
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 576,
+        "y": 576
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 10
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 12
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level_bonus": 10
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level_bonus": 11
+      },
+      {
+        "slot": 5,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 12
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 11
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      }
+    ]
+  },
+  "bracken_rise": {
+    "chunk": [
+      -2,
+      1
+    ],
+    "source_map": "bramble_den",
+    "theme": "bracken_den",
+    "windpine_share": 4,
+    "patches": [
+      [
+        176,
+        536,
+        120,
+        96,
+        22
+      ],
+      [
+        600,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        176,
+        536,
+        100,
+        80,
+        22
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        29,
+        33
+      ],
+      [
+        29,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 136,
+        "y": 504
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 216,
+        "y": 512
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 136,
+        "y": 560
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 216,
+        "y": 560
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 12
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level_bonus": 10
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level_bonus": 10
+      },
+      {
+        "slot": 3,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 11
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level_bonus": 10
+      },
+      {
+        "slot": 6,
+        "enemy": "thorn_beetle",
+        "level_bonus": 11
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level_bonus": 10
+      }
+    ]
+  },
+  "ambergrass_steppe": {
+    "chunk": [
+      2,
+      1
+    ],
+    "source_map": "stonebloom_clearing",
+    "theme": "dry_meadow",
+    "windpine_share": 8,
+    "patches": [
+      [
+        496,
+        472,
+        120,
+        96,
+        20
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        22
+      ]
+    ],
+    "open_glades": [
+      [
+        496,
+        472,
+        100,
+        80,
+        20
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        30,
+        33
+      ],
+      [
+        30,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 456,
+        "y": 440
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 536,
+        "y": 448
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 456,
+        "y": 496
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 536,
+        "y": 496
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 10
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level_bonus": 12
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 12
+      },
+      {
+        "slot": 3,
+        "enemy": "thorn_beetle",
+        "level_bonus": 10
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 11
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level_bonus": 12
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 11
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      }
+    ]
+  },
+  "thornwind_den": {
+    "chunk": [
+      -2,
+      2
+    ],
+    "source_map": "bramble_den",
+    "theme": "bracken_den",
+    "windpine_share": 4,
+    "patches": [
+      [
+        480,
+        392,
+        120,
+        96,
+        22
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        480,
+        392,
+        100,
+        80,
+        22
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        31,
+        33
+      ],
+      [
+        31,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 440,
+        "y": 360
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 520,
+        "y": 368
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 440,
+        "y": 416
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 520,
+        "y": 416
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 11
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level_bonus": 10
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level_bonus": 10
+      },
+      {
+        "slot": 3,
+        "enemy": "slateback_wolf",
+        "level_bonus": 11
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 10
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level_bonus": 10
+      },
+      {
+        "slot": 6,
+        "enemy": "thorn_beetle",
+        "level_bonus": 11
+      },
+      {
+        "slot": 7,
+        "enemy": "white_tusk",
+        "level_bonus": 10
+      }
+    ]
+  },
+  "southwind_heath": {
+    "chunk": [
+      -1,
+      2
+    ],
+    "source_map": "bramble_den",
+    "theme": "herb_heath",
+    "windpine_share": 4,
+    "patches": [
+      [
+        176,
+        512,
+        120,
+        96,
+        22
+      ],
+      [
+        600,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        176,
+        512,
+        100,
+        80,
+        22
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        29,
+        33
+      ],
+      [
+        29,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 136,
+        "y": 480
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 216,
+        "y": 488
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 136,
+        "y": 536
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 216,
+        "y": 536
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 11
+      },
+      {
+        "slot": 1,
+        "enemy": "thorn_beetle",
+        "level_bonus": 11
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level_bonus": 10
+      },
+      {
+        "slot": 3,
+        "enemy": "carrion_hawk",
+        "level_bonus": 11
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 10
+      },
+      {
+        "slot": 5,
+        "enemy": "thorn_beetle",
+        "level_bonus": 10
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level_bonus": 10
+      }
+    ]
+  },
+  "sunbleached_trail": {
+    "chunk": [
+      0,
+      2
+    ],
+    "source_map": "sunward_path",
+    "theme": "dry_meadow",
+    "windpine_share": 8,
+    "patches": [
+      [
+        496,
+        456,
+        120,
+        96,
+        20
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        22
+      ]
+    ],
+    "open_glades": [
+      [
+        496,
+        456,
+        100,
+        80,
+        20
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        30,
+        33
+      ],
+      [
+        30,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 456,
+        "y": 424
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 536,
+        "y": 432
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 456,
+        "y": 480
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 536,
+        "y": 480
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 11
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level_bonus": 11
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 10
+      },
+      {
+        "slot": 3,
+        "enemy": "thorn_beetle",
+        "level_bonus": 11
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 10
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level_bonus": 10
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 12
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level_bonus": 10
+      }
+    ]
+  },
+  "runestone_terrace": {
+    "chunk": [
+      1,
+      2
+    ],
+    "source_map": "stonebloom_clearing",
+    "theme": "herb_heath",
+    "windpine_share": 4,
+    "patches": [
+      [
+        464,
+        488,
+        120,
+        96,
+        22
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        464,
+        488,
+        100,
+        80,
+        22
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        31,
+        33
+      ],
+      [
+        31,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 424,
+        "y": 456
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 504,
+        "y": 464
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 424,
+        "y": 512
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 504,
+        "y": 512
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 11
+      },
+      {
+        "slot": 1,
+        "enemy": "thorn_beetle",
+        "level_bonus": 11
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level_bonus": 10
+      },
+      {
+        "slot": 3,
+        "enemy": "carrion_hawk",
+        "level_bonus": 11
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 10
+      },
+      {
+        "slot": 5,
+        "enemy": "thorn_beetle",
+        "level_bonus": 10
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level_bonus": 12
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level_bonus": 10
+      }
+    ]
+  },
+  "stonebloom_heights": {
+    "chunk": [
+      2,
+      2
+    ],
+    "source_map": "stonebloom_clearing",
+    "theme": "runestone_shelf",
+    "windpine_share": 4,
+    "patches": [
+      [
+        520,
+        536,
+        120,
+        96,
+        21
+      ],
+      [
+        184,
+        552,
+        88,
+        104,
+        20
+      ]
+    ],
+    "open_glades": [
+      [
+        520,
+        536,
+        100,
+        80,
+        21
+      ]
+    ],
+    "spur": [
+      [
+        25,
+        33
+      ],
+      [
+        29,
+        33
+      ],
+      [
+        29,
+        35
+      ]
+    ],
+    "props": [
+      {
+        "id": "prop_092",
+        "asset": "tier2_runestone",
+        "x": 480,
+        "y": 504
+      },
+      {
+        "id": "prop_093",
+        "asset": "boulder_moss",
+        "x": 560,
+        "y": 512
+      },
+      {
+        "id": "prop_110",
+        "asset": "upland_herbs",
+        "x": 480,
+        "y": 560
+      },
+      {
+        "id": "prop_121",
+        "asset": "upland_herbs",
+        "x": 560,
+        "y": 560
+      },
+      {
+        "id": "prop_256",
+        "asset": "windpine",
+        "x": 460,
+        "y": 700
+      },
+      {
+        "id": "prop_258",
+        "asset": "windpine",
+        "x": 420,
+        "y": 700
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 10
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level_bonus": 11
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level_bonus": 10
+      },
+      {
+        "slot": 3,
+        "enemy": "slateback_wolf",
+        "level_bonus": 10
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 10
+      },
+      {
+        "slot": 5,
+        "enemy": "burrow_crab",
+        "level_bonus": 10
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 11
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level_bonus": 10
+      }
+    ]
+  }
+}

@@ -8,6 +8,19 @@
       "args": [
         "${workspaceFolder}/tools/flash_cardputer.sh"
       ],
+      "windows": {
+        "command": "${env:USERPROFILE}\\.platformio\\penv\\Scripts\\platformio.exe",
+        "args": [
+          "run",
+          "--project-dir",
+          "${workspaceFolder}",
+          "-e",
+          "cardputer-hollowroad",
+          "-t",
+          "upload"
+        ]
+      },
+      "dependsOn": "Cardputer: Check SD artwork",
       "options": {
         "cwd": "${workspaceFolder}"
       },
@@ -23,7 +36,10 @@
     {
       "label": "Cardputer: Build",
       "type": "process",
-      "command": "/home/t490/.local/bin/pio",
+      "command": "${env:HOME}/.platformio/penv/bin/platformio",
+      "windows": {
+        "command": "${env:USERPROFILE}\\.platformio\\penv\\Scripts\\platformio.exe"
+      },
       "args": [
         "run",
         "--project-dir",
@@ -41,6 +57,22 @@
       "problemMatcher": [
         "$gcc"
       ]
+    },
+    {
+      "label": "Cardputer: Check SD artwork",
+      "type": "process",
+      "command": "${env:HOME}/.platformio/penv/bin/python",
+      "windows": {
+        "command": "${env:USERPROFILE}\\.platformio\\penv\\Scripts\\python.exe"
+      },
+      "args": [
+        "${workspaceFolder}/game/tools/install_sd_art.py",
+        "check"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
     }
   ]
 }

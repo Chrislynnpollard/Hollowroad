@@ -1,0 +1,2326 @@
+{
+  "world_bounds": [
+    0,
+    0,
+    768,
+    768
+  ],
+  "shapes": [
+    {
+      "object": "prop_000",
+      "shape": "rect",
+      "rect": [
+        229,
+        197,
+        70,
+        39
+      ]
+    },
+    {
+      "object": "prop_001",
+      "shape": "ellipse",
+      "center": [
+        216,
+        298
+      ],
+      "radii": [
+        9,
+        5
+      ]
+    },
+    {
+      "object": "prop_002",
+      "shape": "rect",
+      "rect": [
+        402,
+        321,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_003",
+      "shape": "rect",
+      "rect": [
+        503,
+        400,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_004",
+      "shape": "ellipse",
+      "center": [
+        594,
+        219
+      ],
+      "radii": [
+        7,
+        12
+      ]
+    },
+    {
+      "object": "prop_005",
+      "shape": "rect",
+      "rect": [
+        510,
+        201,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_006",
+      "shape": "ellipse",
+      "center": [
+        620,
+        450
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_007",
+      "shape": "ellipse",
+      "center": [
+        548,
+        515
+      ],
+      "radii": [
+        9,
+        5
+      ]
+    },
+    {
+      "object": "prop_008",
+      "shape": "rect",
+      "rect": [
+        626,
+        489,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_009",
+      "shape": "ellipse",
+      "center": [
+        668,
+        493
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_010",
+      "shape": "rect",
+      "rect": [
+        507,
+        292,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_011",
+      "shape": "rect",
+      "rect": [
+        502,
+        663,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_012",
+      "shape": "rect",
+      "rect": [
+        157,
+        174,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_013",
+      "shape": "rect",
+      "rect": [
+        96,
+        196,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_014",
+      "shape": "ellipse",
+      "center": [
+        465,
+        155
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_015",
+      "shape": "ellipse",
+      "center": [
+        488,
+        156
+      ],
+      "radii": [
+        9,
+        5
+      ]
+    },
+    {
+      "object": "prop_016",
+      "shape": "rect",
+      "rect": [
+        625,
+        538,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_017",
+      "shape": "rect",
+      "rect": [
+        471,
+        602,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_018",
+      "shape": "rect",
+      "rect": [
+        526,
+        455,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_019",
+      "shape": "rect",
+      "rect": [
+        157,
+        205,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_020",
+      "shape": "rect",
+      "rect": [
+        340,
+        146,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_021",
+      "shape": "rect",
+      "rect": [
+        376,
+        162,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_022",
+      "shape": "ellipse",
+      "center": [
+        111,
+        306
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_023",
+      "shape": "rect",
+      "rect": [
+        552,
+        474,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_024",
+      "shape": "rect",
+      "rect": [
+        587,
+        494,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_025",
+      "shape": "rect",
+      "rect": [
+        639,
+        333,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_026",
+      "shape": "ellipse",
+      "center": [
+        224,
+        111
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_027",
+      "shape": "rect",
+      "rect": [
+        356,
+        190,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_028",
+      "shape": "rect",
+      "rect": [
+        396,
+        194,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_029",
+      "shape": "rect",
+      "rect": [
+        412,
+        170,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_030",
+      "shape": "ellipse",
+      "center": [
+        662,
+        465
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_031",
+      "shape": "ellipse",
+      "center": [
+        467,
+        199
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_032",
+      "shape": "ellipse",
+      "center": [
+        496,
+        558
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_033",
+      "shape": "ellipse",
+      "center": [
+        548,
+        609
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_034",
+      "shape": "ellipse",
+      "center": [
+        114,
+        225
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_035",
+      "shape": "ellipse",
+      "center": [
+        400,
+        276
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_036",
+      "shape": "rect",
+      "rect": [
+        388,
+        218,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_037",
+      "shape": "rect",
+      "rect": [
+        458,
+        505,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_038",
+      "shape": "rect",
+      "rect": [
+        575,
+        365,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_039",
+      "shape": "ellipse",
+      "center": [
+        332,
+        244
+      ],
+      "radii": [
+        17,
+        5
+      ]
+    },
+    {
+      "object": "prop_040",
+      "shape": "ellipse",
+      "center": [
+        372,
+        244
+      ],
+      "radii": [
+        17,
+        5
+      ]
+    },
+    {
+      "object": "prop_041",
+      "shape": "rect",
+      "rect": [
+        551,
+        571,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_042",
+      "shape": "rect",
+      "rect": [
+        427,
+        107,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_043",
+      "shape": "rect",
+      "rect": [
+        333,
+        104,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_044",
+      "shape": "rect",
+      "rect": [
+        120,
+        172,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_045",
+      "shape": "ellipse",
+      "center": [
+        166,
+        94
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_046",
+      "shape": "rect",
+      "rect": [
+        544,
+        348,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_047",
+      "shape": "rect",
+      "rect": [
+        535,
+        303,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_048",
+      "shape": "rect",
+      "rect": [
+        360,
+        282,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_049",
+      "shape": "rect",
+      "rect": [
+        400,
+        298,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_050",
+      "shape": "rect",
+      "rect": [
+        593,
+        342,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_051",
+      "shape": "ellipse",
+      "center": [
+        218,
+        145
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_052",
+      "shape": "rect",
+      "rect": [
+        514,
+        330,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_053",
+      "shape": "rect",
+      "rect": [
+        583,
+        284,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_054",
+      "shape": "ellipse",
+      "center": [
+        463,
+        306
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_055",
+      "shape": "ellipse",
+      "center": [
+        140,
+        289
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_056",
+      "shape": "ellipse",
+      "center": [
+        516,
+        593
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_057",
+      "shape": "rect",
+      "rect": [
+        511,
+        368,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_058",
+      "shape": "ellipse",
+      "center": [
+        670,
+        362
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_059",
+      "shape": "ellipse",
+      "center": [
+        184,
+        328
+      ],
+      "radii": [
+        7,
+        4
+      ]
+    },
+    {
+      "object": "prop_060",
+      "shape": "rect",
+      "rect": [
+        236,
+        314,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_061",
+      "shape": "ellipse",
+      "center": [
+        190,
+        199
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_062",
+      "shape": "rect",
+      "rect": [
+        458,
+        368,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_063",
+      "shape": "ellipse",
+      "center": [
+        224,
+        364
+      ],
+      "radii": [
+        7,
+        4
+      ]
+    },
+    {
+      "object": "prop_064",
+      "shape": "rect",
+      "rect": [
+        302,
+        159,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_065",
+      "shape": "rect",
+      "rect": [
+        618,
+        375,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_066",
+      "shape": "ellipse",
+      "center": [
+        469,
+        254
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_067",
+      "shape": "rect",
+      "rect": [
+        486,
+        635,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_068",
+      "shape": "ellipse",
+      "center": [
+        160,
+        380
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_069",
+      "shape": "ellipse",
+      "center": [
+        509,
+        104
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_070",
+      "shape": "ellipse",
+      "center": [
+        248,
+        390
+      ],
+      "radii": [
+        10,
+        11
+      ]
+    },
+    {
+      "object": "prop_071",
+      "shape": "ellipse",
+      "center": [
+        288,
+        396
+      ],
+      "radii": [
+        17,
+        5
+      ]
+    },
+    {
+      "object": "prop_072",
+      "shape": "ellipse",
+      "center": [
+        368,
+        390
+      ],
+      "radii": [
+        10,
+        11
+      ]
+    },
+    {
+      "object": "prop_073",
+      "shape": "ellipse",
+      "center": [
+        416,
+        388
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_074",
+      "shape": "ellipse",
+      "center": [
+        676,
+        662
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_075",
+      "shape": "rect",
+      "rect": [
+        98,
+        263,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_076",
+      "shape": "rect",
+      "rect": [
+        142,
+        138,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_077",
+      "shape": "rect",
+      "rect": [
+        191,
+        107,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_078",
+      "shape": "rect",
+      "rect": [
+        300,
+        434,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_079",
+      "shape": "rect",
+      "rect": [
+        122,
+        335,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_080",
+      "shape": "rect",
+      "rect": [
+        518,
+        623,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_081",
+      "shape": "rect",
+      "rect": [
+        137,
+        238,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_082",
+      "shape": "rect",
+      "rect": [
+        191,
+        167,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_083",
+      "shape": "ellipse",
+      "center": [
+        626,
+        286
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_085",
+      "shape": "ellipse",
+      "center": [
+        132,
+        203
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_086",
+      "shape": "rect",
+      "rect": [
+        587,
+        459,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_087",
+      "shape": "rect",
+      "rect": [
+        586,
+        629,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_088",
+      "shape": "ellipse",
+      "center": [
+        252,
+        160
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_089",
+      "shape": "rect",
+      "rect": [
+        171,
+        141,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_090",
+      "shape": "ellipse",
+      "center": [
+        175,
+        235
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_091",
+      "shape": "ellipse",
+      "center": [
+        507,
+        264
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_092",
+      "shape": "ellipse",
+      "center": [
+        420,
+        416
+      ],
+      "radii": [
+        6,
+        3
+      ]
+    },
+    {
+      "object": "prop_093",
+      "shape": "ellipse",
+      "center": [
+        460,
+        426
+      ],
+      "radii": [
+        6,
+        3
+      ]
+    },
+    {
+      "object": "prop_094",
+      "shape": "ellipse",
+      "center": [
+        475,
+        114
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_095",
+      "shape": "ellipse",
+      "center": [
+        573,
+        321
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_096",
+      "shape": "rect",
+      "rect": [
+        657,
+        526,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_097",
+      "shape": "ellipse",
+      "center": [
+        543,
+        270
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_098",
+      "shape": "ellipse",
+      "center": [
+        550,
+        378
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_110",
+      "shape": "ellipse",
+      "center": [
+        306,
+        553
+      ],
+      "radii": [
+        9,
+        5
+      ]
+    },
+    {
+      "object": "prop_121",
+      "shape": "ellipse",
+      "center": [
+        186,
+        593
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_135",
+      "shape": "rect",
+      "rect": [
+        15,
+        15,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_136",
+      "shape": "rect",
+      "rect": [
+        38,
+        14,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_137",
+      "shape": "rect",
+      "rect": [
+        98,
+        9,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_138",
+      "shape": "rect",
+      "rect": [
+        125,
+        10,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_139",
+      "shape": "rect",
+      "rect": [
+        149,
+        9,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_140",
+      "shape": "ellipse",
+      "center": [
+        222,
+        11
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_141",
+      "shape": "ellipse",
+      "center": [
+        312,
+        11
+      ],
+      "radii": [
+        9,
+        4
+      ]
+    },
+    {
+      "object": "prop_142",
+      "shape": "ellipse",
+      "center": [
+        363,
+        17
+      ],
+      "radii": [
+        10,
+        5
+      ]
+    },
+    {
+      "object": "prop_143",
+      "shape": "rect",
+      "rect": [
+        397,
+        14,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_144",
+      "shape": "ellipse",
+      "center": [
+        430,
+        18
+      ],
+      "radii": [
+        17,
+        4
+      ]
+    },
+    {
+      "object": "prop_145",
+      "shape": "ellipse",
+      "center": [
+        477,
+        14
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_146",
+      "shape": "rect",
+      "rect": [
+        497,
+        11,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_147",
+      "shape": "rect",
+      "rect": [
+        535,
+        14,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_148",
+      "shape": "rect",
+      "rect": [
+        564,
+        13,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_149",
+      "shape": "ellipse",
+      "center": [
+        617,
+        16
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_150",
+      "shape": "rect",
+      "rect": [
+        674,
+        13,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_151",
+      "shape": "rect",
+      "rect": [
+        702,
+        13,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_152",
+      "shape": "rect",
+      "rect": [
+        30,
+        35,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_153",
+      "shape": "rect",
+      "rect": [
+        79,
+        30,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_155",
+      "shape": "ellipse",
+      "center": [
+        219,
+        34
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_156",
+      "shape": "ellipse",
+      "center": [
+        248,
+        38
+      ],
+      "radii": [
+        9,
+        5
+      ]
+    },
+    {
+      "object": "prop_157",
+      "shape": "ellipse",
+      "center": [
+        332,
+        39
+      ],
+      "radii": [
+        9,
+        4
+      ]
+    },
+    {
+      "object": "prop_158",
+      "shape": "ellipse",
+      "center": [
+        380,
+        37
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_159",
+      "shape": "rect",
+      "rect": [
+        451,
+        30,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_161",
+      "shape": "rect",
+      "rect": [
+        632,
+        34,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_163",
+      "shape": "rect",
+      "rect": [
+        31,
+        58,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_164",
+      "shape": "rect",
+      "rect": [
+        745,
+        59,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_165",
+      "shape": "rect",
+      "rect": [
+        12,
+        80,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_167",
+      "shape": "ellipse",
+      "center": [
+        110,
+        106
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_170",
+      "shape": "ellipse",
+      "center": [
+        263,
+        98
+      ],
+      "radii": [
+        10,
+        5
+      ]
+    },
+    {
+      "object": "prop_171",
+      "shape": "ellipse",
+      "center": [
+        293,
+        105
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_174",
+      "shape": "ellipse",
+      "center": [
+        377,
+        102
+      ],
+      "radii": [
+        9,
+        5
+      ]
+    },
+    {
+      "object": "prop_179",
+      "shape": "ellipse",
+      "center": [
+        660,
+        99
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_180",
+      "shape": "rect",
+      "rect": [
+        5,
+        118,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_181",
+      "shape": "ellipse",
+      "center": [
+        680,
+        125
+      ],
+      "radii": [
+        9,
+        4
+      ]
+    },
+    {
+      "object": "prop_182",
+      "shape": "rect",
+      "rect": [
+        743,
+        124,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_183",
+      "shape": "ellipse",
+      "center": [
+        10,
+        150
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_184",
+      "shape": "rect",
+      "rect": [
+        36,
+        140,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_187",
+      "shape": "rect",
+      "rect": [
+        20,
+        186,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_189",
+      "shape": "ellipse",
+      "center": [
+        653,
+        168
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_191",
+      "shape": "ellipse",
+      "center": [
+        662,
+        194
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_192",
+      "shape": "rect",
+      "rect": [
+        744,
+        191,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_193",
+      "shape": "ellipse",
+      "center": [
+        36,
+        210
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_195",
+      "shape": "ellipse",
+      "center": [
+        654,
+        215
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_197",
+      "shape": "ellipse",
+      "center": [
+        17,
+        232
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_200",
+      "shape": "rect",
+      "rect": [
+        11,
+        280,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_201",
+      "shape": "ellipse",
+      "center": [
+        40,
+        277
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_203",
+      "shape": "rect",
+      "rect": [
+        742,
+        279,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_205",
+      "shape": "rect",
+      "rect": [
+        15,
+        319,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_209",
+      "shape": "rect",
+      "rect": [
+        749,
+        324,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_210",
+      "shape": "rect",
+      "rect": [
+        10,
+        346,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_211",
+      "shape": "ellipse",
+      "center": [
+        42,
+        344
+      ],
+      "radii": [
+        9,
+        5
+      ]
+    },
+    {
+      "object": "prop_213",
+      "shape": "rect",
+      "rect": [
+        33,
+        364,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_216",
+      "shape": "ellipse",
+      "center": [
+        752,
+        385
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_217",
+      "shape": "ellipse",
+      "center": [
+        34,
+        412
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_218",
+      "shape": "ellipse",
+      "center": [
+        747,
+        408
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_219",
+      "shape": "rect",
+      "rect": [
+        6,
+        428,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_220",
+      "shape": "ellipse",
+      "center": [
+        746,
+        432
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_221",
+      "shape": "rect",
+      "rect": [
+        15,
+        451,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_224",
+      "shape": "rect",
+      "rect": [
+        12,
+        496,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_225",
+      "shape": "ellipse",
+      "center": [
+        746,
+        497
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_226",
+      "shape": "ellipse",
+      "center": [
+        37,
+        521
+      ],
+      "radii": [
+        9,
+        5
+      ]
+    },
+    {
+      "object": "prop_227",
+      "shape": "ellipse",
+      "center": [
+        111,
+        516
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_229",
+      "shape": "ellipse",
+      "center": [
+        19,
+        539
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_232",
+      "shape": "rect",
+      "rect": [
+        744,
+        539,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_233",
+      "shape": "ellipse",
+      "center": [
+        37,
+        565
+      ],
+      "radii": [
+        17,
+        4
+      ]
+    },
+    {
+      "object": "prop_237",
+      "shape": "ellipse",
+      "center": [
+        657,
+        586
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_238",
+      "shape": "rect",
+      "rect": [
+        745,
+        585,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_239",
+      "shape": "ellipse",
+      "center": [
+        749,
+        610
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_240",
+      "shape": "ellipse",
+      "center": [
+        15,
+        633
+      ],
+      "radii": [
+        5,
+        4
+      ]
+    },
+    {
+      "object": "prop_241",
+      "shape": "ellipse",
+      "center": [
+        105,
+        626
+      ],
+      "radii": [
+        17,
+        4
+      ]
+    },
+    {
+      "object": "prop_243",
+      "shape": "rect",
+      "rect": [
+        750,
+        630,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_244",
+      "shape": "ellipse",
+      "center": [
+        35,
+        654
+      ],
+      "radii": [
+        17,
+        4
+      ]
+    },
+    {
+      "object": "prop_247",
+      "shape": "ellipse",
+      "center": [
+        155,
+        648
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_249",
+      "shape": "ellipse",
+      "center": [
+        223,
+        649
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_251",
+      "shape": "ellipse",
+      "center": [
+        272,
+        648
+      ],
+      "radii": [
+        17,
+        4
+      ]
+    },
+    {
+      "object": "prop_252",
+      "shape": "ellipse",
+      "center": [
+        295,
+        651
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_260",
+      "shape": "ellipse",
+      "center": [
+        636,
+        651
+      ],
+      "radii": [
+        10,
+        5
+      ]
+    },
+    {
+      "object": "prop_262",
+      "shape": "rect",
+      "rect": [
+        7,
+        668,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_263",
+      "shape": "ellipse",
+      "center": [
+        126,
+        676
+      ],
+      "radii": [
+        9,
+        4
+      ]
+    },
+    {
+      "object": "prop_266",
+      "shape": "ellipse",
+      "center": [
+        222,
+        671
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_267",
+      "shape": "ellipse",
+      "center": [
+        290,
+        674
+      ],
+      "radii": [
+        9,
+        4
+      ]
+    },
+    {
+      "object": "prop_268",
+      "shape": "ellipse",
+      "center": [
+        331,
+        677
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_270",
+      "shape": "ellipse",
+      "center": [
+        454,
+        678
+      ],
+      "radii": [
+        17,
+        4
+      ]
+    },
+    {
+      "object": "prop_275",
+      "shape": "rect",
+      "rect": [
+        14,
+        693,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_276",
+      "shape": "rect",
+      "rect": [
+        745,
+        695,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_277",
+      "shape": "rect",
+      "rect": [
+        8,
+        741,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_278",
+      "shape": "rect",
+      "rect": [
+        35,
+        734,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_279",
+      "shape": "ellipse",
+      "center": [
+        61,
+        744
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_280",
+      "shape": "rect",
+      "rect": [
+        102,
+        736,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_281",
+      "shape": "ellipse",
+      "center": [
+        170,
+        740
+      ],
+      "radii": [
+        9,
+        5
+      ]
+    },
+    {
+      "object": "prop_282",
+      "shape": "ellipse",
+      "center": [
+        194,
+        743
+      ],
+      "radii": [
+        17,
+        4
+      ]
+    },
+    {
+      "object": "prop_283",
+      "shape": "rect",
+      "rect": [
+        212,
+        735,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_284",
+      "shape": "rect",
+      "rect": [
+        244,
+        735,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_285",
+      "shape": "rect",
+      "rect": [
+        308,
+        735,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_286",
+      "shape": "ellipse",
+      "center": [
+        338,
+        744
+      ],
+      "radii": [
+        13,
+        5
+      ]
+    },
+    {
+      "object": "prop_287",
+      "shape": "ellipse",
+      "center": [
+        410,
+        744
+      ],
+      "radii": [
+        9,
+        4
+      ]
+    },
+    {
+      "object": "prop_288",
+      "shape": "rect",
+      "rect": [
+        444,
+        736,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_289",
+      "shape": "rect",
+      "rect": [
+        519,
+        742,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_290",
+      "shape": "ellipse",
+      "center": [
+        569,
+        737
+      ],
+      "radii": [
+        12,
+        4
+      ]
+    },
+    {
+      "object": "prop_291",
+      "shape": "rect",
+      "rect": [
+        651,
+        737,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_292",
+      "shape": "rect",
+      "rect": [
+        702,
+        741,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_293",
+      "shape": "rect",
+      "rect": [
+        727,
+        736,
+        8,
+        6
+      ]
+    },
+    {
+      "object": "prop_294",
+      "shape": "ellipse",
+      "center": [
+        754,
+        739
+      ],
+      "radii": [
+        17,
+        4
+      ]
+    },
+    {
+      "object": "prop_295",
+      "shape": "ellipse",
+      "center": [
+        112,
+        97
+      ],
+      "radii": [
+        18,
+        9
+      ]
+    },
+    {
+      "object": "prop_296",
+      "shape": "ellipse",
+      "center": [
+        584,
+        109
+      ],
+      "radii": [
+        7,
+        4
+      ]
+    },
+    {
+      "object": "prop_297",
+      "shape": "ellipse",
+      "center": [
+        674,
+        282
+      ],
+      "radii": [
+        9,
+        5
+      ]
+    },
+    {
+      "object": "prop_298",
+      "shape": "ellipse",
+      "center": [
+        650,
+        603
+      ],
+      "radii": [
+        18,
+        9
+      ]
+    },
+    {
+      "object": "prop_299",
+      "shape": "ellipse",
+      "center": [
+        112,
+        574
+      ],
+      "radii": [
+        10,
+        5
+      ]
+    },
+    {
+      "object": "prop_300",
+      "shape": "ellipse",
+      "center": [
+        362,
+        684
+      ],
+      "radii": [
+        9,
+        5
+      ]
+    }
+  ]
+}

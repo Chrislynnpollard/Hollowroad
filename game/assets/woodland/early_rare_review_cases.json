@@ -1,0 +1,422 @@
+[
+  {
+    "name": "tinleaf_dirk",
+    "options": {
+      "weapon": "equip_tinleaf_dirk"
+    }
+  },
+  {
+    "name": "tinleaf_dirk_amberguard",
+    "options": {
+      "head_item": "amberguard_coif",
+      "chest_item": "amberguard_jacket",
+      "legs_item": "amberguard_leggings",
+      "weapon": "equip_tinleaf_dirk",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "tinleaf_dirk_briarhide",
+    "options": {
+      "head_item": "briarhide_hood",
+      "chest_item": "briarhide_jacket",
+      "legs_item": "briarhide_leggings",
+      "weapon": "equip_tinleaf_dirk",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "tinleaf_dirk_candleglow",
+    "options": {
+      "head_item": "candleglow_hood",
+      "chest_item": "candleglow_robes",
+      "legs_item": "candleglow_leggings",
+      "weapon": "equip_tinleaf_dirk",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "rivet_mace",
+    "options": {
+      "weapon": "equip_rivet_mace"
+    }
+  },
+  {
+    "name": "rivet_mace_amberguard",
+    "options": {
+      "head_item": "amberguard_coif",
+      "chest_item": "amberguard_jacket",
+      "legs_item": "amberguard_leggings",
+      "weapon": "equip_rivet_mace",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "rivet_mace_briarhide",
+    "options": {
+      "head_item": "briarhide_hood",
+      "chest_item": "briarhide_jacket",
+      "legs_item": "briarhide_leggings",
+      "weapon": "equip_rivet_mace",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "rivet_mace_candleglow",
+    "options": {
+      "head_item": "candleglow_hood",
+      "chest_item": "candleglow_robes",
+      "legs_item": "candleglow_leggings",
+      "weapon": "equip_rivet_mace",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "copperthorn_sabre",
+    "options": {
+      "weapon": "equip_copperthorn_sabre"
+    }
+  },
+  {
+    "name": "copperthorn_sabre_amberguard",
+    "options": {
+      "head_item": "amberguard_coif",
+      "chest_item": "amberguard_jacket",
+      "legs_item": "amberguard_leggings",
+      "weapon": "equip_copperthorn_sabre",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "copperthorn_sabre_briarhide",
+    "options": {
+      "head_item": "briarhide_hood",
+      "chest_item": "briarhide_jacket",
+      "legs_item": "briarhide_leggings",
+      "weapon": "equip_copperthorn_sabre",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "copperthorn_sabre_candleglow",
+    "options": {
+      "head_item": "candleglow_hood",
+      "chest_item": "candleglow_robes",
+      "legs_item": "candleglow_leggings",
+      "weapon": "equip_copperthorn_sabre",
+      "shield": "equip_shield_wood"
+    }
+  },
+  {
+    "name": "reedwhistle_bow",
+    "options": {
+      "weapon": "equip_reedwhistle_bow"
+    }
+  },
+  {
+    "name": "reedwhistle_bow_amberguard",
+    "options": {
+      "head_item": "amberguard_coif",
+      "chest_item": "amberguard_jacket",
+      "legs_item": "amberguard_leggings",
+      "weapon": "equip_reedwhistle_bow"
+    }
+  },
+  {
+    "name": "reedwhistle_bow_briarhide",
+    "options": {
+      "head_item": "briarhide_hood",
+      "chest_item": "briarhide_jacket",
+      "legs_item": "briarhide_leggings",
+      "weapon": "equip_reedwhistle_bow"
+    }
+  },
+  {
+    "name": "reedwhistle_bow_candleglow",
+    "options": {
+      "head_item": "candleglow_hood",
+      "chest_item": "candleglow_robes",
+      "legs_item": "candleglow_leggings",
+      "weapon": "equip_reedwhistle_bow"
+    }
+  },
+  {
+    "name": "briarhook_bow",
+    "options": {
+      "weapon": "equip_briarhook_bow"
+    }
+  },
+  {
+    "name": "briarhook_bow_amberguard",
+    "options": {
+      "head_item": "amberguard_coif",
+      "chest_item": "amberguard_jacket",
+      "legs_item": "amberguard_leggings",
+      "weapon": "equip_briarhook_bow"
+    }
+  },
+  {
+    "name": "briarhook_bow_briarhide",
+    "options": {
+      "head_item": "briarhide_hood",
+      "chest_item": "briarhide_jacket",
+      "legs_item": "briarhide_leggings",
+      "weapon": "equip_briarhook_bow"
+    }
+  },
+  {
+    "name": "briarhook_bow_candleglow",
+    "options": {
+      "head_item": "candleglow_hood",
+      "chest_item": "candleglow_robes",
+      "legs_item": "candleglow_leggings",
+      "weapon": "equip_briarhook_bow"
+    }
+  },
+  {
+    "name": "foxtrail_recurve",
+    "options": {
+      "weapon": "equip_foxtrail_recurve"
+    }
+  },
+  {
+    "name": "foxtrail_recurve_amberguard",
+    "options": {
+      "head_item": "amberguard_coif",
+      "chest_item": "amberguard_jacket",
+      "legs_item": "amberguard_leggings",
+      "weapon": "equip_foxtrail_recurve"
+    }
+  },
+  {
+    "name": "foxtrail_recurve_briarhide",
+    "options": {
+      "head_item": "briarhide_hood",
+      "chest_item": "briarhide_jacket",
+      "legs_item": "briarhide_leggings",
+      "weapon": "equip_foxtrail_recurve"
+    }
+  },
+  {
+    "name": "foxtrail_recurve_candleglow",
+    "options": {
+      "head_item": "candleglow_hood",
+      "chest_item": "candleglow_robes",
+      "legs_item": "candleglow_leggings",
+      "weapon": "equip_foxtrail_recurve"
+    }
+  },
+  {
+    "name": "dewdrop_wand",
+    "options": {
+      "weapon": "equip_dewdrop_wand"
+    }
+  },
+  {
+    "name": "dewdrop_wand_amberguard",
+    "options": {
+      "head_item": "amberguard_coif",
+      "chest_item": "amberguard_jacket",
+      "legs_item": "amberguard_leggings",
+      "weapon": "equip_dewdrop_wand"
+    }
+  },
+  {
+    "name": "dewdrop_wand_briarhide",
+    "options": {
+      "head_item": "briarhide_hood",
+      "chest_item": "briarhide_jacket",
+      "legs_item": "briarhide_leggings",
+      "weapon": "equip_dewdrop_wand"
+    }
+  },
+  {
+    "name": "dewdrop_wand_candleglow",
+    "options": {
+      "head_item": "candleglow_hood",
+      "chest_item": "candleglow_robes",
+      "legs_item": "candleglow_leggings",
+      "weapon": "equip_dewdrop_wand"
+    }
+  },
+  {
+    "name": "cinderbud_staff",
+    "options": {
+      "weapon": "equip_cinderbud_staff"
+    }
+  },
+  {
+    "name": "cinderbud_staff_amberguard",
+    "options": {
+      "head_item": "amberguard_coif",
+      "chest_item": "amberguard_jacket",
+      "legs_item": "amberguard_leggings",
+      "weapon": "equip_cinderbud_staff"
+    }
+  },
+  {
+    "name": "cinderbud_staff_briarhide",
+    "options": {
+      "head_item": "briarhide_hood",
+      "chest_item": "briarhide_jacket",
+      "legs_item": "briarhide_leggings",
+      "weapon": "equip_cinderbud_staff"
+    }
+  },
+  {
+    "name": "cinderbud_staff_candleglow",
+    "options": {
+      "head_item": "candleglow_hood",
+      "chest_item": "candleglow_robes",
+      "legs_item": "candleglow_leggings",
+      "weapon": "equip_cinderbud_staff"
+    }
+  },
+  {
+    "name": "glowcap_crook",
+    "options": {
+      "weapon": "equip_glowcap_crook"
+    }
+  },
+  {
+    "name": "glowcap_crook_amberguard",
+    "options": {
+      "head_item": "amberguard_coif",
+      "chest_item": "amberguard_jacket",
+      "legs_item": "amberguard_leggings",
+      "weapon": "equip_glowcap_crook"
+    }
+  },
+  {
+    "name": "glowcap_crook_briarhide",
+    "options": {
+      "head_item": "briarhide_hood",
+      "chest_item": "briarhide_jacket",
+      "legs_item": "briarhide_leggings",
+      "weapon": "equip_glowcap_crook"
+    }
+  },
+  {
+    "name": "glowcap_crook_candleglow",
+    "options": {
+      "head_item": "candleglow_hood",
+      "chest_item": "candleglow_robes",
+      "legs_item": "candleglow_leggings",
+      "weapon": "equip_glowcap_crook"
+    }
+  },
+  {
+    "name": "amberguard",
+    "options": {
+      "head_item": "amberguard_coif",
+      "chest_item": "amberguard_jacket",
+      "legs_item": "amberguard_leggings"
+    }
+  },
+  {
+    "name": "amberguard_coif_mixed",
+    "options": {
+      "head_item": "amberguard_coif",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "amberguard_jacket_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "amberguard_jacket",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "amberguard_leggings_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "amberguard_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "briarhide",
+    "options": {
+      "head_item": "briarhide_hood",
+      "chest_item": "briarhide_jacket",
+      "legs_item": "briarhide_leggings"
+    }
+  },
+  {
+    "name": "briarhide_hood_mixed",
+    "options": {
+      "head_item": "briarhide_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "briarhide_jacket_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "briarhide_jacket",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "briarhide_leggings_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "briarhide_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "candleglow",
+    "options": {
+      "head_item": "candleglow_hood",
+      "chest_item": "candleglow_robes",
+      "legs_item": "candleglow_leggings"
+    }
+  },
+  {
+    "name": "candleglow_hood_mixed",
+    "options": {
+      "head_item": "candleglow_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "candleglow_robes_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "candleglow_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "candleglow_leggings_mixed",
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "candleglow_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  }
+]

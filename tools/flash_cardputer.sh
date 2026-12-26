@@ -14,7 +14,7 @@ if [[ ! -x "$pio_bin" ]]; then
     exit 1
 fi
 # Firmware upload cannot write the removable SD card. Validate the paired pack first.
-game_dir="$(CDPATH= cd -- "$project_dir/../../Idle Atom/IdleAtom" && pwd)"
+game_dir="$project_dir/game"
 python3 "$game_dir/tools/install_sd_art.py" check
 printf 'SD artwork must also be installed: %s/sdcard/hollowroad/equipment.pak\n' "$game_dir"
 restart_recorder=false
@@ -24,7 +24,7 @@ cleanup() {
     fi
 }
 trap cleanup EXIT
-if systemctl --user is-active --quiet cardputer-recorder.service; then
+if command -v systemctl >/dev/null 2>&1 && systemctl --user is-active --quiet cardputer-recorder.service; then
     restart_recorder=true
     systemctl --user stop cardputer-recorder.service
 fi

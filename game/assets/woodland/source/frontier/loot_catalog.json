@@ -1,0 +1,62 @@
+[
+  {
+    "asset": "frontier_loot_toad_skin",
+    "enemy": "mossback_toad",
+    "sale_price": 4
+  },
+  {
+    "asset": "frontier_loot_venom_bladder",
+    "enemy": "mossback_toad",
+    "sale_price": 6
+  },
+  {
+    "asset": "frontier_loot_tawny_caps",
+    "enemy": "mossback_toad",
+    "sale_price": 3
+  },
+  {
+    "asset": "frontier_loot_frog_bone_charm",
+    "enemy": "mossback_toad",
+    "sale_price": 8
+  },
+  {
+    "asset": "frontier_loot_ragged_scarf",
+    "enemy": "hedge_scavenger",
+    "sale_price": 4
+  },
+  {
+    "asset": "frontier_loot_leather_scraps",
+    "enemy": "hedge_scavenger",
+    "sale_price": 5
+  },
+  {
+    "asset": "frontier_loot_copper_ring",
+    "enemy": "hedge_scavenger",
+    "sale_price": 8
+  },
+  {
+    "asset": "frontier_loot_stolen_purse",
+    "enemy": "hedge_scavenger",
+    "sale_price": 10
+  },
+  {
+    "asset": "frontier_loot_rat_claws",
+    "enemy": "wood_rat",
+    "sale_price": 2
+  },
+  {
+    "asset": "frontier_loot_coarse_whiskers",
+    "enemy": "wood_rat",
+    "sale_price": 2
+  },
+  {
+    "asset": "frontier_loot_rune_splinter",
+    "enemy": "rune_keeper",
+    "sale_price": 7
+  },
+  {
+    "asset": "frontier_loot_dark_resin",
+    "enemy": "rune_keeper",
+    "sale_price": 5
+  }
+]

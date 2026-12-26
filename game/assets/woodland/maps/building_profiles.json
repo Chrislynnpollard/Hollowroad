@@ -1,0 +1,98 @@
+{
+  "rootbound_trail": {
+    "add": [
+      {
+        "asset": "frontier_hunters_leanto",
+        "x": 136,
+        "y": 408,
+        "name": "Trail shelter"
+      }
+    ],
+    "exterior": "frontier_slate_cottage"
+  },
+  "mosswatch_hollow": {
+    "add": [
+      {
+        "asset": "frontier_hunters_leanto",
+        "x": 424,
+        "y": 224,
+        "name": "Reed gatherer shelter"
+      }
+    ]
+  },
+  "sunward_path": {
+    "add": [
+      {
+        "asset": "frontier_thatch_cottage",
+        "x": 240,
+        "y": 584,
+        "name": "Roadside smallholding"
+      }
+    ],
+    "exterior": "frontier_thatch_cottage"
+  },
+  "waystone_grove": {
+    "add": [
+      {
+        "asset": "frontier_hunters_leanto",
+        "x": 328,
+        "y": 432,
+        "name": "Pilgrim shelter"
+      }
+    ],
+    "exterior": "frontier_slate_cottage"
+  },
+  "oldwood_approach": {
+    "exterior": "frontier_wayside_inn"
+  },
+  "fernwater_crossing": {
+    "exterior": "frontier_wayside_inn"
+  },
+  "stonebloom_clearing": {
+    "exterior": "frontier_slate_cottage",
+    "add": [
+      {
+        "asset": "frontier_open_smithy",
+        "x": 320,
+        "y": 284,
+        "name": "Stoneworkers workshop"
+      }
+    ]
+  },
+  "bracken_rise": {
+    "exterior": "frontier_thatch_cottage"
+  },
+  "sagewater_hollow": {
+    "exterior": "frontier_slate_cottage"
+  },
+  "old_quarry_road": {
+    "exterior": "frontier_slate_cottage",
+    "add": [
+      {
+        "asset": "frontier_open_smithy",
+        "x": 320,
+        "y": 284,
+        "name": "Quarry workshop"
+      }
+    ]
+  },
+  "coldwater_trail": {
+    "exterior": "frontier_slate_cottage"
+  },
+  "windscar_pass": {
+    "exterior": "frontier_slate_cottage"
+  },
+  "longmeadow_reach": {
+    "exterior": "frontier_thatch_cottage"
+  },
+  "woodland_roads": {
+    "add": [
+      {
+        "asset": "frontier_open_smithy",
+        "x": 328,
+        "y": 292,
+        "name": "Home workshop"
+      }
+    ]
+  }
+}

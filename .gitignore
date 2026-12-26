@@ -5,3 +5,8 @@
 reference/
 backups/
 logs/
+__pycache__/
+*.pyc
+.venv*/
+game/sdcard/hollowroad/*
+!game/sdcard/hollowroad/equipment.pak

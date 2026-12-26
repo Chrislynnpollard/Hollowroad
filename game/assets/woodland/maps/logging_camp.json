@@ -1,0 +1,24 @@
+{
+  "name": "Deadfall Yard",
+  "chunk": [
+    0,
+    -1
+  ],
+  "encounter": 0,
+  "warden": [
+    376,
+    440
+  ],
+  "sign": [
+    328,
+    388
+  ],
+  "cache": [
+    424,
+    448
+  ],
+  "approach": [
+    424,
+    464
+  ]
+}

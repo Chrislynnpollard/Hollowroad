@@ -15,7 +15,7 @@
     },
     {
       "text": "$(arrow-right) Flash Cardputer",
-      "tooltip": "Flash Cardputer (automatically pauses/restores recorder)",
+      "tooltip": "Flash Cardputer (close serial monitors first)",
       "commands": [
         {
           "id": "workbench.action.tasks.runTask",

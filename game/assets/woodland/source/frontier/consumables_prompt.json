@@ -1,0 +1,5 @@
+{
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "prompt": "Use case: stylized-concept. Asset type: source sheet for tiny pixel-art RPG inventory icons. Create four distinct consumable item icons arranged in one horizontal row with equal square cells, left to right: a small rustic loaf of trail bread wrapped with twine, a wooden bowl of hearty vegetable stew with visible steam, a large crimson greater-health potion in a round glass bottle with a gold stopper, and a bright blue-violet focus tonic in a narrow glass vial with a silver stopper. Crisp hand-authored 16-bit pixel art, chunky silhouettes, limited warm woodland RPG palette, readable when reduced to 16x16 pixels. Exactly four isolated centered objects with transparent space. No text, labels, UI frames, characters, hands, logos, watermarks, gradients, photographic rendering, or extra objects."
+}

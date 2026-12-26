@@ -1,0 +1,260 @@
+{
+  "source": "town_life_source.png",
+  "assets": {
+    "town_resident_0_south": {
+      "crop": [
+        0,
+        0,
+        315,
+        300
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "town_resident_0_west": {
+      "crop": [
+        315,
+        0,
+        630,
+        300
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "town_resident_0_east": {
+      "crop": [
+        630,
+        0,
+        945,
+        300
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "town_resident_0_north": {
+      "crop": [
+        945,
+        0,
+        1269,
+        300
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "town_resident_1_south": {
+      "crop": [
+        0,
+        300,
+        315,
+        590
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "town_resident_1_west": {
+      "crop": [
+        315,
+        300,
+        630,
+        590
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "town_resident_1_east": {
+      "crop": [
+        630,
+        300,
+        945,
+        590
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "town_resident_1_north": {
+      "crop": [
+        945,
+        300,
+        1269,
+        590
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "town_resident_2_south": {
+      "crop": [
+        0,
+        590,
+        315,
+        880
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "town_resident_2_west": {
+      "crop": [
+        315,
+        590,
+        630,
+        880
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "town_resident_2_east": {
+      "crop": [
+        675,
+        590,
+        945,
+        880
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "town_resident_2_north": {
+      "crop": [
+        945,
+        590,
+        1269,
+        880
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "resident"
+    },
+    "mossgate_hen": {
+      "crop": [
+        0,
+        900,
+        300,
+        1240
+      ],
+      "size": [
+        28,
+        28
+      ],
+      "pivot": [
+        14,
+        26
+      ],
+      "kind": "enemy"
+    },
+    "mossgate_rooster": {
+      "crop": [
+        300,
+        900,
+        610,
+        1240
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "pivot": [
+        16,
+        30
+      ],
+      "kind": "enemy"
+    },
+    "wizard_storefront": {
+      "crop": [
+        630,
+        875,
+        1269,
+        1240
+      ],
+      "size": [
+        72,
+        56
+      ],
+      "pivot": [
+        36,
+        54
+      ],
+      "kind": "prop"
+    }
+  }
+}

@@ -1,0 +1,854 @@
+{
+  "APPLE": {
+    "heal": 4,
+    "buy": 0,
+    "sell": 2,
+    "bonus_weight": 0
+  },
+  "HEALTH_POTION": {
+    "heal": 10,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 4
+  },
+  "STRENGTH_POTION": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 12,
+    "bonus_weight": 2
+  },
+  "WOOD_SHIELD": {
+    "heal": 0,
+    "buy": 15,
+    "sell": 3,
+    "bonus_weight": 5
+  },
+  "IRON_SHIELD": {
+    "heal": 0,
+    "buy": 40,
+    "sell": 8,
+    "bonus_weight": 2
+  },
+  "CHIPPED_SWORD": {
+    "heal": 0,
+    "buy": 20,
+    "sell": 3,
+    "bonus_weight": 5
+  },
+  "SHORT_SWORD": {
+    "heal": 0,
+    "buy": 45,
+    "sell": 8,
+    "bonus_weight": 2
+  },
+  "BOW": {
+    "heal": 0,
+    "buy": 25,
+    "sell": 3,
+    "bonus_weight": 4
+  },
+  "ARROW": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 12
+  },
+  "ARROW_BUNDLE": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 5
+  },
+  "TEAL_RUNE": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "AMBER_RUNE": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "GOLD": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "LOG": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 5,
+    "bonus_weight": 0
+  },
+  "CAVE_MUSHROOM": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "FORAGED_HERBS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "FLINT": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "MOSSWATCH_FANGBLADE": {
+    "heal": 0,
+    "buy": 180,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "WAYSTONE_LONGBOW": {
+    "heal": 0,
+    "buy": 180,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "BRAMBLETHORN_STAFF": {
+    "heal": 0,
+    "buy": 180,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "STONEBLOOM_AXE": {
+    "heal": 0,
+    "buy": 180,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "RUNESTONE": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "CLOTH_CHEST_1": {
+    "heal": 0,
+    "buy": 18,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "CLOTH_CHEST_2": {
+    "heal": 0,
+    "buy": 45,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "CLOTH_CHEST_3": {
+    "heal": 0,
+    "buy": 72,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "CLOTH_PANTS_1": {
+    "heal": 0,
+    "buy": 12,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "CLOTH_PANTS_2": {
+    "heal": 0,
+    "buy": 30,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "CLOTH_PANTS_3": {
+    "heal": 0,
+    "buy": 48,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "CHICKEN_FEATHER": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "CHICKEN_HAT": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "CHICKEN_PANTS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "LEATHER_JACKET": {
+    "heal": 0,
+    "buy": 120,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "TOAD_SKIN": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 4,
+    "bonus_weight": 0
+  },
+  "VENOM_BLADDER": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 6,
+    "bonus_weight": 0
+  },
+  "TAWNY_CAPS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 3,
+    "bonus_weight": 0
+  },
+  "FROG_BONE_CHARM": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "RAGGED_SCARF": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 4,
+    "bonus_weight": 0
+  },
+  "LEATHER_SCRAPS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 5,
+    "bonus_weight": 0
+  },
+  "COPPER_RING": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "STOLEN_PURSE": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 10,
+    "bonus_weight": 0
+  },
+  "RAT_CLAWS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 2,
+    "bonus_weight": 0
+  },
+  "COARSE_WHISKERS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 2,
+    "bonus_weight": 0
+  },
+  "RUNE_SPLINTER": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 7,
+    "bonus_weight": 0
+  },
+  "DARK_RESIN": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 5,
+    "bonus_weight": 0
+  },
+  "LEATHER_CAP": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "LEATHER_PANTS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "STEEL_SWORD": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "REINFORCED_BOW": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "ELDER_STAFF": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "STEEL_SHIELD": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "KNIGHT_SWORD": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "YEW_BOW": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "TEAL_STAFF": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "TOWER_SHIELD": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "RUNED_SWORD": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "WAR_BOW": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "ARCHMAGE_STAFF": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "RUNED_SHIELD": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "WOOD_CLUB": {
+    "heal": 0,
+    "buy": 6,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "SLING": {
+    "heal": 0,
+    "buy": 6,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "CARVED_STAFF": {
+    "heal": 0,
+    "buy": 6,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "BARK_BUCKLER": {
+    "heal": 0,
+    "buy": 5,
+    "sell": 1,
+    "bonus_weight": 0
+  },
+  "TRAIL_BREAD": {
+    "heal": 6,
+    "buy": 5,
+    "sell": 2,
+    "bonus_weight": 0
+  },
+  "HEARTY_STEW": {
+    "heal": 12,
+    "buy": 14,
+    "sell": 6,
+    "bonus_weight": 0
+  },
+  "GREATER_HEALTH_POTION": {
+    "heal": 20,
+    "buy": 30,
+    "sell": 15,
+    "bonus_weight": 0
+  },
+  "FOCUS_TONIC": {
+    "heal": 0,
+    "buy": 20,
+    "sell": 10,
+    "bonus_weight": 0
+  },
+  "QUARRY_HELM": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 18,
+    "bonus_weight": 0
+  },
+  "QUARRY_MAIL": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 30,
+    "bonus_weight": 0
+  },
+  "QUARRY_GREAVES": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 22,
+    "bonus_weight": 0
+  },
+  "RANGER_HOOD": {
+    "heal": 0,
+    "buy": 48,
+    "sell": 12,
+    "bonus_weight": 0
+  },
+  "RUNESTITCHED_HOOD": {
+    "heal": 0,
+    "buy": 52,
+    "sell": 13,
+    "bonus_weight": 0
+  },
+  "IRON_KETTLE_HELM": {
+    "heal": 0,
+    "buy": 42,
+    "sell": 10,
+    "bonus_weight": 0
+  },
+  "BRAMBLE_SPEAR": {
+    "heal": 0,
+    "buy": 55,
+    "sell": 14,
+    "bonus_weight": 0
+  },
+  "OAK_LOG": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 9,
+    "bonus_weight": 0
+  },
+  "MAPLE_LOG": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 16,
+    "bonus_weight": 0
+  },
+  "YEW_LOG": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 25,
+    "bonus_weight": 0
+  },
+  "SCAVENGER_VEST": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 12,
+    "bonus_weight": 0
+  },
+  "TRAILWARDEN_LEGGINGS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 35,
+    "bonus_weight": 0
+  },
+  "RUNEKEEPER_VESTMENTS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 45,
+    "bonus_weight": 0
+  },
+  "PADDED_COIF": {
+    "heal": 0,
+    "buy": 8,
+    "sell": 2,
+    "bonus_weight": 0
+  },
+  "PADDED_VEST": {
+    "heal": 0,
+    "buy": 18,
+    "sell": 4,
+    "bonus_weight": 0
+  },
+  "PADDED_LEGGINGS": {
+    "heal": 0,
+    "buy": 12,
+    "sell": 3,
+    "bonus_weight": 0
+  },
+  "MARSH_HOOD": {
+    "heal": 0,
+    "buy": 35,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "MARSH_JACKET": {
+    "heal": 0,
+    "buy": 70,
+    "sell": 17,
+    "bonus_weight": 0
+  },
+  "MARSH_LEGGINGS": {
+    "heal": 0,
+    "buy": 45,
+    "sell": 11,
+    "bonus_weight": 0
+  },
+  "ACOLYTE_HOOD": {
+    "heal": 0,
+    "buy": 65,
+    "sell": 16,
+    "bonus_weight": 0
+  },
+  "ACOLYTE_ROBES": {
+    "heal": 0,
+    "buy": 130,
+    "sell": 32,
+    "bonus_weight": 0
+  },
+  "ACOLYTE_LEGGINGS": {
+    "heal": 0,
+    "buy": 85,
+    "sell": 21,
+    "bonus_weight": 0
+  },
+  "IRONWATCH_HELM": {
+    "heal": 0,
+    "buy": 160,
+    "sell": 40,
+    "bonus_weight": 0
+  },
+  "IRONWATCH_MAIL": {
+    "heal": 0,
+    "buy": 320,
+    "sell": 80,
+    "bonus_weight": 0
+  },
+  "IRONWATCH_GREAVES": {
+    "heal": 0,
+    "buy": 210,
+    "sell": 52,
+    "bonus_weight": 0
+  },
+  "DUSKTRACKER_HOOD": {
+    "heal": 0,
+    "buy": 260,
+    "sell": 65,
+    "bonus_weight": 0
+  },
+  "DUSKTRACKER_JACKET": {
+    "heal": 0,
+    "buy": 520,
+    "sell": 130,
+    "bonus_weight": 0
+  },
+  "DUSKTRACKER_LEGGINGS": {
+    "heal": 0,
+    "buy": 340,
+    "sell": 85,
+    "bonus_weight": 0
+  },
+  "STARWOVEN_HOOD": {
+    "heal": 0,
+    "buy": 400,
+    "sell": 100,
+    "bonus_weight": 0
+  },
+  "STARWOVEN_ROBES": {
+    "heal": 0,
+    "buy": 800,
+    "sell": 200,
+    "bonus_weight": 0
+  },
+  "STARWOVEN_LEGGINGS": {
+    "heal": 0,
+    "buy": 520,
+    "sell": 130,
+    "bonus_weight": 0
+  },
+  "RUSTGUARD_SABRE": {
+    "heal": 0,
+    "buy": 45,
+    "sell": 11,
+    "bonus_weight": 0
+  },
+  "QUARRY_CLEAVER": {
+    "heal": 0,
+    "buy": 220,
+    "sell": 55,
+    "bonus_weight": 0
+  },
+  "DAWNSTEEL_LONGSWORD": {
+    "heal": 0,
+    "buy": 700,
+    "sell": 175,
+    "bonus_weight": 0
+  },
+  "ASH_SHORTBOW": {
+    "heal": 0,
+    "buy": 50,
+    "sell": 12,
+    "bonus_weight": 0
+  },
+  "HORN_RECURVE": {
+    "heal": 0,
+    "buy": 240,
+    "sell": 60,
+    "bonus_weight": 0
+  },
+  "MOONSTRING_LONGBOW": {
+    "heal": 0,
+    "buy": 740,
+    "sell": 185,
+    "bonus_weight": 0
+  },
+  "EMBERWOOD_WAND": {
+    "heal": 0,
+    "buy": 50,
+    "sell": 12,
+    "bonus_weight": 0
+  },
+  "AMBERFOCUS_STAFF": {
+    "heal": 0,
+    "buy": 240,
+    "sell": 60,
+    "bonus_weight": 0
+  },
+  "ASTRAL_CROOK": {
+    "heal": 0,
+    "buy": 740,
+    "sell": 185,
+    "bonus_weight": 0
+  },
+  "TINLEAF_DIRK": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "RIVET_MACE": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 12,
+    "bonus_weight": 0
+  },
+  "COPPERTHORN_SABRE": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 16,
+    "bonus_weight": 0
+  },
+  "REEDWHISTLE_BOW": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "BRIARHOOK_BOW": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 12,
+    "bonus_weight": 0
+  },
+  "FOXTRAIL_RECURVE": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 16,
+    "bonus_weight": 0
+  },
+  "DEWDROP_WAND": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "CINDERBUD_STAFF": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 12,
+    "bonus_weight": 0
+  },
+  "GLOWCAP_CROOK": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 16,
+    "bonus_weight": 0
+  },
+  "AMBERGUARD_COIF": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "AMBERGUARD_JACKET": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 14,
+    "bonus_weight": 0
+  },
+  "AMBERGUARD_LEGGINGS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 10,
+    "bonus_weight": 0
+  },
+  "BRIARHIDE_HOOD": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "BRIARHIDE_JACKET": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 14,
+    "bonus_weight": 0
+  },
+  "BRIARHIDE_LEGGINGS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 10,
+    "bonus_weight": 0
+  },
+  "CANDLEGLOW_HOOD": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "CANDLEGLOW_ROBES": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 14,
+    "bonus_weight": 0
+  },
+  "CANDLEGLOW_LEGGINGS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 10,
+    "bonus_weight": 0
+  },
+  "NEEDLEBARK_KNIFE": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "PEBBLEHEAD_HAMMER": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 12,
+    "bonus_weight": 0
+  },
+  "RAINSTEEL_CUTLASS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 16,
+    "bonus_weight": 0
+  },
+  "WILLOWISP_BOW": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "STAGHORN_BOW": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 12,
+    "bonus_weight": 0
+  },
+  "SEDGE_RECURVE": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 16,
+    "bonus_weight": 0
+  },
+  "ACORN_WAND": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "FLINTROOT_STAFF": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 12,
+    "bonus_weight": 0
+  },
+  "MISTGLASS_CROOK": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 16,
+    "bonus_weight": 0
+  },
+  "FERNWEAVE_HOOD": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "FERNWEAVE_JACKET": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 14,
+    "bonus_weight": 0
+  },
+  "FERNWEAVE_LEGGINGS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 10,
+    "bonus_weight": 0
+  },
+  "STONEPATCH_COIF": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "STONEPATCH_JACKET": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 14,
+    "bonus_weight": 0
+  },
+  "STONEPATCH_LEGGINGS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 10,
+    "bonus_weight": 0
+  },
+  "RAINTHREAD_HOOD": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 8,
+    "bonus_weight": 0
+  },
+  "RAINTHREAD_ROBES": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 14,
+    "bonus_weight": 0
+  },
+  "RAINTHREAD_LEGGINGS": {
+    "heal": 0,
+    "buy": 0,
+    "sell": 10,
+    "bonus_weight": 0
+  }
+}

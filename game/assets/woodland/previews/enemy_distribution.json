@@ -1,0 +1,3602 @@
+[
+  {
+    "map": "mosswatch_hollow",
+    "chunk": [
+      -1,
+      -1
+    ],
+    "tier": 1,
+    "theme": "moss",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 2,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 2,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "wood_rat",
+        "level": 3,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level": 5,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 6,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "wood_rat",
+        "level": 6,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "wood_rat",
+        "level": 7,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level": 13,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "oldwood_approach",
+    "chunk": [
+      0,
+      -1
+    ],
+    "tier": 1,
+    "theme": "logging",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 2,
+        "boss": false,
+        "x": 376,
+        "y": 440
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 3,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "wood_rat",
+        "level": 5,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "wood_rat",
+        "level": 5,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 7,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "wood_rat",
+        "level": 8,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "wood_rat",
+        "level": 7,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "wood_rat",
+        "level": 10,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "waystone_grove",
+    "chunk": [
+      1,
+      -1
+    ],
+    "tier": 1,
+    "theme": "runes",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 1,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 3,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "wood_rat",
+        "level": 5,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level": 4,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 6,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "wood_rat",
+        "level": 8,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "wood_rat",
+        "level": 7,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level": 13,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "rootbound_trail",
+    "chunk": [
+      -1,
+      0
+    ],
+    "tier": 1,
+    "theme": "roots",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 3,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 2,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "wood_rat",
+        "level": 3,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "thorn_beetle",
+        "level": 6,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 6,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "wood_rat",
+        "level": 6,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "wood_rat",
+        "level": 8,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "wood_rat",
+        "level": 10,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "fernwater_crossing",
+    "chunk": [
+      1,
+      0
+    ],
+    "tier": 1,
+    "theme": "water",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 1,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 4,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "wood_rat",
+        "level": 5,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level": 4,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 6,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "wood_rat",
+        "level": 8,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "wood_rat",
+        "level": 8,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "wood_rat",
+        "level": 10,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "bramble_den",
+    "chunk": [
+      -1,
+      1
+    ],
+    "tier": 1,
+    "theme": "bramble",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 2,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 2,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "wood_rat",
+        "level": 3,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "wood_rat",
+        "level": 5,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 5,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "wood_rat",
+        "level": 6,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "wood_rat",
+        "level": 8,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level": 13,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "sunward_path",
+    "chunk": [
+      0,
+      1
+    ],
+    "tier": 1,
+    "theme": "meadow",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 2,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 3,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "wood_rat",
+        "level": 3,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "thorn_beetle",
+        "level": 5,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 5,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "wood_rat",
+        "level": 6,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "wood_rat",
+        "level": 9,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "wood_rat",
+        "level": 10,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "stonebloom_clearing",
+    "chunk": [
+      1,
+      1
+    ],
+    "tier": 1,
+    "theme": "stone",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 1,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 3,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "wood_rat",
+        "level": 3,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level": 4,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 5,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "wood_rat",
+        "level": 6,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "wood_rat",
+        "level": 8,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level": 13,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "cairnwatch_hollow",
+    "chunk": [
+      -2,
+      -2
+    ],
+    "tier": 2,
+    "theme": "cairn_field",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 12,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level": 12,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "slateback_wolf",
+        "level": 13,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level": 15,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 16,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "carrion_hawk",
+        "level": 16,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level": 17,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level": 20,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "windpine_ascent",
+    "chunk": [
+      -1,
+      -2
+    ],
+    "tier": 2,
+    "theme": "windpine_ridge",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 12,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level": 13,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 15,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level": 15,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 17,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level": 18,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 17,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level": 20,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "slateback_reach",
+    "chunk": [
+      0,
+      -2
+    ],
+    "tier": 2,
+    "theme": "slate_grove",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 12,
+        "boss": false,
+        "x": 376,
+        "y": 440
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level": 13,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 15,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level": 15,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level": 17,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "mistcap_sprout",
+        "level": 18,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level": 17,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level": 20,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "broken_cairns",
+    "chunk": [
+      1,
+      -2
+    ],
+    "tier": 2,
+    "theme": "runestone_shelf",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 12,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level": 13,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level": 15,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "slateback_wolf",
+        "level": 15,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 17,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "burrow_crab",
+        "level": 18,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 17,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level": 20,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "stonehorn_crown",
+    "chunk": [
+      2,
+      -2
+    ],
+    "tier": 2,
+    "theme": "cairn_field",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 11,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level": 13,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "slateback_wolf",
+        "level": 15,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level": 14,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 16,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "carrion_hawk",
+        "level": 18,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level": 17,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "white_tusk",
+        "level": 20,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "highroot_shelf",
+    "chunk": [
+      -2,
+      -1
+    ],
+    "tier": 2,
+    "theme": "windpine_ridge",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 13,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level": 12,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 13,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level": 16,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 16,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level": 16,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 18,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level": 18,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "sagewater_hollow",
+    "chunk": [
+      2,
+      -1
+    ],
+    "tier": 2,
+    "theme": "spring_hollow",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 11,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 14,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level": 15,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level": 14,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 16,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "mossback_toad",
+        "level": 18,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "mistcap_sprout",
+        "level": 18,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level": 20,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "rivenstone_pass",
+    "chunk": [
+      -2,
+      0
+    ],
+    "tier": 2,
+    "theme": "runestone_shelf",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 13,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level": 12,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level": 13,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "slateback_wolf",
+        "level": 16,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 16,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "burrow_crab",
+        "level": 16,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 18,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level": 18,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "eastern_scree",
+    "chunk": [
+      2,
+      0
+    ],
+    "tier": 2,
+    "theme": "slate_grove",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 11,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level": 14,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 15,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level": 14,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level": 16,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "mistcap_sprout",
+        "level": 18,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level": 18,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level": 20,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "bracken_rise",
+    "chunk": [
+      -2,
+      1
+    ],
+    "tier": 2,
+    "theme": "bracken_den",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 13,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level": 12,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level": 13,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "slateback_wolf",
+        "level": 16,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 16,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level": 16,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "thorn_beetle",
+        "level": 18,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level": 18,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "ambergrass_steppe",
+    "chunk": [
+      2,
+      1
+    ],
+    "tier": 2,
+    "theme": "dry_meadow",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 11,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level": 14,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 15,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "thorn_beetle",
+        "level": 14,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 16,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level": 18,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 18,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level": 20,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "thornwind_den",
+    "chunk": [
+      -2,
+      2
+    ],
+    "tier": 2,
+    "theme": "bracken_den",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 12,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level": 12,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level": 13,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "slateback_wolf",
+        "level": 15,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 15,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level": 16,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "thorn_beetle",
+        "level": 18,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "white_tusk",
+        "level": 20,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "southwind_heath",
+    "chunk": [
+      -1,
+      2
+    ],
+    "tier": 2,
+    "theme": "herb_heath",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 12,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "thorn_beetle",
+        "level": 13,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level": 13,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "carrion_hawk",
+        "level": 15,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 15,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "thorn_beetle",
+        "level": 16,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level": 19,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level": 18,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "sunbleached_trail",
+    "chunk": [
+      0,
+      2
+    ],
+    "tier": 2,
+    "theme": "dry_meadow",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 12,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level": 13,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 13,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "thorn_beetle",
+        "level": 15,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 15,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level": 16,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 19,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level": 18,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "runestone_terrace",
+    "chunk": [
+      1,
+      2
+    ],
+    "tier": 2,
+    "theme": "herb_heath",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 12,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "thorn_beetle",
+        "level": 13,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level": 13,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "carrion_hawk",
+        "level": 15,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 15,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "thorn_beetle",
+        "level": 16,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level": 19,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level": 18,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "stonebloom_heights",
+    "chunk": [
+      2,
+      2
+    ],
+    "tier": 2,
+    "theme": "runestone_shelf",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 11,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level": 13,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level": 13,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "slateback_wolf",
+        "level": 14,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 15,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "burrow_crab",
+        "level": 16,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 18,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level": 20,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "frostroot_watch",
+    "chunk": [
+      -3,
+      -3
+    ],
+    "tier": 3,
+    "theme": "ruins",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 25,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level": 23,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "hedge_scavenger",
+        "level": 24,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level": 26,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level": 27,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level": 22,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 21,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level": 30,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "windscar_pass",
+    "chunk": [
+      -2,
+      -3
+    ],
+    "tier": 3,
+    "theme": "quarry",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 23,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "burrow_crab",
+        "level": 22,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 25,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level": 24,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "burrow_crab",
+        "level": 27,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level": 26,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 21,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "hedge_scavenger",
+        "level": 28,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "bracken_crown",
+    "chunk": [
+      -1,
+      -3
+    ],
+    "tier": 3,
+    "theme": "hunters",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 21,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level": 20,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level": 23,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level": 22,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "thorn_beetle",
+        "level": 25,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level": 24,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level": 19,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level": 26,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "bracken_verge",
+    "chunk": [
+      0,
+      -3
+    ],
+    "tier": 3,
+    "theme": "road",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 18,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "hedge_scavenger",
+        "level": 17,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 20,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level": 19,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 22,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level": 21,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "thorn_beetle",
+        "level": 16,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "hedge_scavenger",
+        "level": 23,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "mossgate_farmsteads",
+    "chunk": [
+      1,
+      -3
+    ],
+    "tier": 3,
+    "theme": "farm",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 18,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level": 17,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level": 20,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level": 19,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "carrion_hawk",
+        "level": 22,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level": 21,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level": 16,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level": 23,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "mossgate_market",
+    "chunk": [
+      2,
+      -3
+    ],
+    "tier": 3,
+    "theme": "town",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 17,
+        "boss": false,
+        "x": 600,
+        "y": 560
+      },
+      {
+        "slot": 1,
+        "enemy": "hedge_scavenger",
+        "level": 18,
+        "boss": false,
+        "x": 610,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 21,
+        "boss": false,
+        "x": 560,
+        "y": 96
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level": 19,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 22,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "wood_rat",
+        "level": 20,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 16,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "hedge_scavenger",
+        "level": 23,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "eastgate_bluffs",
+    "chunk": [
+      3,
+      -3
+    ],
+    "tier": 3,
+    "theme": "ruins",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 23,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level": 25,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "hedge_scavenger",
+        "level": 26,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level": 22,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level": 24,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level": 27,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 21,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level": 29,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "copperleaf_road",
+    "chunk": [
+      3,
+      -2
+    ],
+    "tier": 3,
+    "theme": "road",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 19,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "hedge_scavenger",
+        "level": 23,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 22,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level": 18,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 20,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level": 25,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "thorn_beetle",
+        "level": 21,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "hedge_scavenger",
+        "level": 24,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "rainbarrow_fields",
+    "chunk": [
+      3,
+      -1
+    ],
+    "tier": 3,
+    "theme": "farm",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 19,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level": 23,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level": 22,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level": 18,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "carrion_hawk",
+        "level": 20,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level": 25,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level": 21,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level": 24,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "sunken_mile",
+    "chunk": [
+      3,
+      0
+    ],
+    "tier": 3,
+    "theme": "wetland",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 19,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 23,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level": 22,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level": 18,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "mossback_toad",
+        "level": 20,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level": 25,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "mistcap_sprout",
+        "level": 21,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "burrow_crab",
+        "level": 24,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "emberreed_fen",
+    "chunk": [
+      3,
+      1
+    ],
+    "tier": 3,
+    "theme": "wetland",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 19,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 23,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level": 22,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level": 18,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "mossback_toad",
+        "level": 20,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level": 25,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "mistcap_sprout",
+        "level": 21,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "burrow_crab",
+        "level": 24,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "ashgrove_march",
+    "chunk": [
+      3,
+      2
+    ],
+    "tier": 3,
+    "theme": "hunters",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 20,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level": 24,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level": 23,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level": 19,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "thorn_beetle",
+        "level": 21,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level": 26,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level": 22,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level": 25,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "cinderwatch_corner",
+    "chunk": [
+      3,
+      3
+    ],
+    "tier": 3,
+    "theme": "ruins",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 25,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level": 26,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "hedge_scavenger",
+        "level": 24,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level": 21,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level": 22,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level": 23,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 27,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "white_tusk",
+        "level": 30,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "southbarrow_downs",
+    "chunk": [
+      2,
+      3
+    ],
+    "tier": 3,
+    "theme": "farm",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 23,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level": 24,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level": 21,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level": 22,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "carrion_hawk",
+        "level": 18,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level": 20,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level": 25,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level": 19,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "redfern_heath",
+    "chunk": [
+      1,
+      3
+    ],
+    "tier": 3,
+    "theme": "heath",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 23,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "thorn_beetle",
+        "level": 24,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level": 21,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "carrion_hawk",
+        "level": 22,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 18,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "thorn_beetle",
+        "level": 20,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level": 25,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level": 19,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "longmeadow_reach",
+    "chunk": [
+      0,
+      3
+    ],
+    "tier": 3,
+    "theme": "farm",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 23,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level": 24,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level": 21,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level": 22,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "carrion_hawk",
+        "level": 18,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level": 20,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level": 25,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level": 19,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "duskroot_fields",
+    "chunk": [
+      -1,
+      3
+    ],
+    "tier": 3,
+    "theme": "heath",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 23,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "thorn_beetle",
+        "level": 24,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level": 21,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "carrion_hawk",
+        "level": 22,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level": 18,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "thorn_beetle",
+        "level": 20,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level": 25,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level": 19,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "blackbriar_verge",
+    "chunk": [
+      -2,
+      3
+    ],
+    "tier": 3,
+    "theme": "hunters",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 24,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level": 25,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level": 22,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level": 23,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "thorn_beetle",
+        "level": 19,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level": 21,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level": 26,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level": 20,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "westwall_thicket",
+    "chunk": [
+      -3,
+      3
+    ],
+    "tier": 3,
+    "theme": "ruins",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 27,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level": 23,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "hedge_scavenger",
+        "level": 24,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level": 26,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level": 21,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level": 22,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 25,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "white_tusk",
+        "level": 29,
+        "boss": true,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "old_quarry_road",
+    "chunk": [
+      -3,
+      2
+    ],
+    "tier": 3,
+    "theme": "quarry",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 24,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "burrow_crab",
+        "level": 20,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 21,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level": 25,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "burrow_crab",
+        "level": 23,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level": 19,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 22,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level": 25,
+        "boss": true,
+        "x": 520,
+        "y": 188
+      }
+    ]
+  },
+  {
+    "map": "mossfen_crossing",
+    "chunk": [
+      -3,
+      1
+    ],
+    "tier": 3,
+    "theme": "wetland",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 24,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 20,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level": 21,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level": 25,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "mossback_toad",
+        "level": 23,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level": 18,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "mistcap_sprout",
+        "level": 22,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "burrow_crab",
+        "level": 19,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "ravenwood_edge",
+    "chunk": [
+      -3,
+      0
+    ],
+    "tier": 3,
+    "theme": "hunters",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 25,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level": 21,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level": 22,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level": 26,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "thorn_beetle",
+        "level": 24,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level": 19,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level": 23,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level": 20,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "coldwater_trail",
+    "chunk": [
+      -3,
+      -1
+    ],
+    "tier": 3,
+    "theme": "wetland",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 24,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level": 20,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level": 21,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level": 25,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "mossback_toad",
+        "level": 23,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level": 18,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "mistcap_sprout",
+        "level": 22,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "burrow_crab",
+        "level": 19,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  },
+  {
+    "map": "slatewind_rise",
+    "chunk": [
+      -3,
+      -2
+    ],
+    "tier": 3,
+    "theme": "quarry",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level": 27,
+        "boss": false,
+        "x": 216,
+        "y": 408
+      },
+      {
+        "slot": 1,
+        "enemy": "burrow_crab",
+        "level": 23,
+        "boss": false,
+        "x": 566,
+        "y": 426
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level": 24,
+        "boss": false,
+        "x": 535,
+        "y": 202
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level": 28,
+        "boss": false,
+        "x": 72,
+        "y": 360
+      },
+      {
+        "slot": 4,
+        "enemy": "burrow_crab",
+        "level": 26,
+        "boss": false,
+        "x": 280,
+        "y": 72
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level": 21,
+        "boss": false,
+        "x": 696,
+        "y": 168
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level": 25,
+        "boss": false,
+        "x": 504,
+        "y": 712
+      },
+      {
+        "slot": 7,
+        "enemy": "hedge_scavenger",
+        "level": 22,
+        "boss": false,
+        "x": 584,
+        "y": 72
+      }
+    ]
+  }
+]

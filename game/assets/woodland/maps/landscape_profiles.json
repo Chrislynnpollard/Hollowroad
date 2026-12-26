@@ -1,0 +1,554 @@
+{
+  "ambergrass_steppe": {
+    "chunk": [
+      2,
+      1
+    ],
+    "theme": "meadow",
+    "seed": 100,
+    "water": []
+  },
+  "ashgrove_march": {
+    "chunk": [
+      3,
+      2
+    ],
+    "theme": "ash",
+    "seed": 107,
+    "water": []
+  },
+  "blackbriar_verge": {
+    "chunk": [
+      -2,
+      3
+    ],
+    "theme": "moss",
+    "seed": 114,
+    "water": []
+  },
+  "bracken_crown": {
+    "chunk": [
+      -1,
+      -3
+    ],
+    "theme": "autumn",
+    "seed": 121,
+    "water": []
+  },
+  "bracken_rise": {
+    "chunk": [
+      -2,
+      1
+    ],
+    "theme": "autumn",
+    "seed": 128,
+    "water": []
+  },
+  "bracken_verge": {
+    "chunk": [
+      0,
+      -3
+    ],
+    "theme": "autumn",
+    "seed": 135,
+    "water": []
+  },
+  "bramble_den": {
+    "chunk": [
+      -1,
+      1
+    ],
+    "theme": "moss",
+    "seed": 142,
+    "water": [
+      {
+        "kind": "pool",
+        "ellipse": [
+          490,
+          510,
+          100,
+          70
+        ]
+      }
+    ]
+  },
+  "broken_cairns": {
+    "chunk": [
+      1,
+      -2
+    ],
+    "theme": "slate",
+    "seed": 149,
+    "water": []
+  },
+  "cairnwatch_hollow": {
+    "chunk": [
+      -2,
+      -2
+    ],
+    "theme": "slate",
+    "seed": 156,
+    "water": []
+  },
+  "cinderwatch_corner": {
+    "chunk": [
+      3,
+      3
+    ],
+    "theme": "ash",
+    "seed": 163,
+    "water": []
+  },
+  "coldwater_trail": {
+    "chunk": [
+      -3,
+      -1
+    ],
+    "theme": "fen",
+    "seed": 170,
+    "water": [
+      {
+        "kind": "stream",
+        "x": 480,
+        "width": 30
+      }
+    ]
+  },
+  "copperleaf_road": {
+    "chunk": [
+      3,
+      -2
+    ],
+    "theme": "autumn",
+    "seed": 177,
+    "water": []
+  },
+  "duskroot_fields": {
+    "chunk": [
+      -1,
+      3
+    ],
+    "theme": "meadow",
+    "seed": 184,
+    "water": []
+  },
+  "eastern_scree": {
+    "chunk": [
+      2,
+      0
+    ],
+    "theme": "slate",
+    "seed": 191,
+    "water": []
+  },
+  "eastgate_bluffs": {
+    "chunk": [
+      3,
+      -3
+    ],
+    "theme": "slate",
+    "seed": 198,
+    "water": []
+  },
+  "emberreed_fen": {
+    "chunk": [
+      3,
+      1
+    ],
+    "theme": "fen",
+    "seed": 205,
+    "water": [
+      {
+        "kind": "pool",
+        "ellipse": [
+          480,
+          510,
+          180,
+          125
+        ]
+      }
+    ]
+  },
+  "fernwater_crossing": {
+    "chunk": [
+      1,
+      0
+    ],
+    "theme": "fen",
+    "seed": 212,
+    "water": [
+      {
+        "kind": "stream",
+        "x": 510,
+        "width": 42
+      },
+      {
+        "kind": "pool",
+        "ellipse": [
+          540,
+          500,
+          130,
+          110
+        ]
+      }
+    ]
+  },
+  "frostroot_watch": {
+    "chunk": [
+      -3,
+      -3
+    ],
+    "theme": "slate",
+    "seed": 219,
+    "water": []
+  },
+  "highroot_shelf": {
+    "chunk": [
+      -2,
+      -1
+    ],
+    "theme": "slate",
+    "seed": 226,
+    "water": []
+  },
+  "longmeadow_reach": {
+    "chunk": [
+      0,
+      3
+    ],
+    "theme": "meadow",
+    "seed": 233,
+    "water": []
+  },
+  "mossfen_crossing": {
+    "chunk": [
+      -3,
+      1
+    ],
+    "theme": "fen",
+    "seed": 240,
+    "water": [
+      {
+        "kind": "stream",
+        "x": 500,
+        "width": 48
+      },
+      {
+        "kind": "pool",
+        "ellipse": [
+          430,
+          510,
+          145,
+          100
+        ]
+      }
+    ]
+  },
+  "mossgate_farmsteads": {
+    "chunk": [
+      1,
+      -3
+    ],
+    "theme": "farmland",
+    "seed": 247,
+    "water": [
+      {
+        "kind": "pool",
+        "ellipse": [
+          490,
+          530,
+          110,
+          65
+        ]
+      }
+    ]
+  },
+  "mossgate_market": {
+    "chunk": [
+      2,
+      -3
+    ],
+    "theme": "village",
+    "seed": 254,
+    "water": []
+  },
+  "mosswatch_hollow": {
+    "chunk": [
+      -1,
+      -1
+    ],
+    "theme": "moss",
+    "seed": 261,
+    "water": [
+      {
+        "kind": "pool",
+        "ellipse": [
+          490,
+          480,
+          115,
+          90
+        ]
+      }
+    ]
+  },
+  "old_quarry_road": {
+    "chunk": [
+      -3,
+      2
+    ],
+    "theme": "slate",
+    "seed": 268,
+    "water": []
+  },
+  "oldwood_approach": {
+    "chunk": [
+      0,
+      -1
+    ],
+    "theme": "autumn",
+    "seed": 275,
+    "water": []
+  },
+  "rainbarrow_fields": {
+    "chunk": [
+      3,
+      -1
+    ],
+    "theme": "meadow",
+    "seed": 282,
+    "water": [
+      {
+        "kind": "pool",
+        "ellipse": [
+          485,
+          510,
+          120,
+          85
+        ]
+      }
+    ]
+  },
+  "ravenwood_edge": {
+    "chunk": [
+      -3,
+      0
+    ],
+    "theme": "moss",
+    "seed": 289,
+    "water": []
+  },
+  "redfern_heath": {
+    "chunk": [
+      1,
+      3
+    ],
+    "theme": "autumn",
+    "seed": 296,
+    "water": []
+  },
+  "rivenstone_pass": {
+    "chunk": [
+      -2,
+      0
+    ],
+    "theme": "slate",
+    "seed": 303,
+    "water": []
+  },
+  "rootbound_trail": {
+    "chunk": [
+      -1,
+      0
+    ],
+    "theme": "moss",
+    "seed": 310,
+    "water": []
+  },
+  "runestone_terrace": {
+    "chunk": [
+      1,
+      2
+    ],
+    "theme": "slate",
+    "seed": 317,
+    "water": []
+  },
+  "sagewater_hollow": {
+    "chunk": [
+      2,
+      -1
+    ],
+    "theme": "fen",
+    "seed": 324,
+    "water": [
+      {
+        "kind": "pool",
+        "ellipse": [
+          510,
+          490,
+          170,
+          140
+        ]
+      }
+    ]
+  },
+  "slateback_reach": {
+    "chunk": [
+      0,
+      -2
+    ],
+    "theme": "slate",
+    "seed": 331,
+    "water": []
+  },
+  "slatewind_rise": {
+    "chunk": [
+      -3,
+      -2
+    ],
+    "theme": "slate",
+    "seed": 338,
+    "water": []
+  },
+  "southbarrow_downs": {
+    "chunk": [
+      2,
+      3
+    ],
+    "theme": "meadow",
+    "seed": 345,
+    "water": []
+  },
+  "southwind_heath": {
+    "chunk": [
+      -1,
+      2
+    ],
+    "theme": "meadow",
+    "seed": 352,
+    "water": []
+  },
+  "stonebloom_clearing": {
+    "chunk": [
+      1,
+      1
+    ],
+    "theme": "slate",
+    "seed": 359,
+    "water": []
+  },
+  "stonebloom_heights": {
+    "chunk": [
+      2,
+      2
+    ],
+    "theme": "slate",
+    "seed": 366,
+    "water": []
+  },
+  "stonehorn_crown": {
+    "chunk": [
+      2,
+      -2
+    ],
+    "theme": "slate",
+    "seed": 373,
+    "water": []
+  },
+  "sunbleached_trail": {
+    "chunk": [
+      0,
+      2
+    ],
+    "theme": "meadow",
+    "seed": 380,
+    "water": []
+  },
+  "sunken_mile": {
+    "chunk": [
+      3,
+      0
+    ],
+    "theme": "fen",
+    "seed": 387,
+    "water": [
+      {
+        "kind": "stream",
+        "x": 520,
+        "width": 55
+      }
+    ]
+  },
+  "sunward_path": {
+    "chunk": [
+      0,
+      1
+    ],
+    "theme": "meadow",
+    "seed": 394,
+    "water": []
+  },
+  "thornwind_den": {
+    "chunk": [
+      -2,
+      2
+    ],
+    "theme": "moss",
+    "seed": 401,
+    "water": []
+  },
+  "waystone_grove": {
+    "chunk": [
+      1,
+      -1
+    ],
+    "theme": "slate",
+    "seed": 408,
+    "water": []
+  },
+  "westwall_thicket": {
+    "chunk": [
+      -3,
+      3
+    ],
+    "theme": "moss",
+    "seed": 415,
+    "water": []
+  },
+  "windpine_ascent": {
+    "chunk": [
+      -1,
+      -2
+    ],
+    "theme": "moss",
+    "seed": 422,
+    "water": []
+  },
+  "windscar_pass": {
+    "chunk": [
+      -2,
+      -3
+    ],
+    "theme": "slate",
+    "seed": 429,
+    "water": []
+  },
+  "woodland_roads": {
+    "chunk": [
+      0,
+      0
+    ],
+    "theme": "village",
+    "seed": 436,
+    "water": []
+  },
+  "hollowrest_graveyard": {
+    "chunk": [
+      0,
+      -4
+    ],
+    "theme": "moss",
+    "seed": 451,
+    "water": []
+  }
+}

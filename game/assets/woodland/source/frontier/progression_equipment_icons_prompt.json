@@ -1,0 +1,6 @@
+{
+  "tool": "built-in image_gen",
+  "use_case": "stylized-concept",
+  "prompt": "Create twelve isolated 16-bit woodland fantasy RPG equipment icons in a transparent 4x3 grid. Columns are sword, bow, staff, shield. Rows are steel/reinforced/elder/steel; knight/yew/teal/tower; runed/war/archmage/runed. Use readable silhouettes, restrained tier accents, no characters, labels, text, overlap, shared shadows, antialiasing, or watermark.",
+  "output": "progression_equipment_icons_source.png"
+}

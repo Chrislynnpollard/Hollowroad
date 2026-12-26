@@ -1,0 +1,106 @@
+{
+  "source_files": [
+    "Modular Red Imp Merchant Shop Sprite Sheet-2.png",
+    "Rundown Woodland Shop Tile Sheet-3.png"
+  ],
+  "merchant_preview_width": 800,
+  "cuts": {
+    "gold_coins": [
+      [
+        306,
+        69,
+        378,
+        127
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        8,
+        14
+      ]
+    ],
+    "imp_merchant": [
+      [
+        42,
+        158,
+        136,
+        269
+      ],
+      [
+        32,
+        32
+      ],
+      [
+        16,
+        30
+      ]
+    ],
+    "shop_counter": [
+      [
+        25,
+        412,
+        209,
+        500
+      ],
+      [
+        48,
+        24
+      ],
+      [
+        24,
+        23
+      ]
+    ],
+    "shop_crate": [
+      [
+        473,
+        419,
+        556,
+        499
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        8,
+        15
+      ]
+    ],
+    "shop_lantern": [
+      [
+        701,
+        416,
+        746,
+        499
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        8,
+        15
+      ]
+    ],
+    "shop_floor": [
+      [
+        8,
+        8,
+        307,
+        404
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "note": "Cabin composition is a reference only. Existing overhead cabin exterior is preserved."
+}

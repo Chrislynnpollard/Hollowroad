@@ -1,0 +1,1055 @@
+[
+  {
+    "name": "rustguard_sabre",
+    "group": "new_weapons",
+    "items": [
+      "RUSTGUARD_SABRE"
+    ],
+    "options": {
+      "weapon": "equip_rustguard_sabre"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "rustguard_sabre_padded",
+    "group": "new_weapons_melee",
+    "items": [
+      "RUSTGUARD_SABRE",
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS",
+      "BARK_BUCKLER"
+    ],
+    "options": {
+      "weapon": "equip_rustguard_sabre",
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings",
+      "shield": "equip_shield_bark_buckler"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "rustguard_sabre_marsh",
+    "group": "new_weapons_melee",
+    "items": [
+      "RUSTGUARD_SABRE",
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS",
+      "WOOD_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_rustguard_sabre",
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings",
+      "shield": "equip_shield_wood"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "rustguard_sabre_acolyte",
+    "group": "new_weapons_melee",
+    "items": [
+      "RUSTGUARD_SABRE",
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS",
+      "IRON_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_rustguard_sabre",
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings",
+      "shield": "equip_shield_iron"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "rustguard_sabre_ironwatch",
+    "group": "new_weapons_melee",
+    "items": [
+      "RUSTGUARD_SABRE",
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES",
+      "STEEL_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_rustguard_sabre",
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves",
+      "shield": "equip_shield_steel"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "rustguard_sabre_dusktracker",
+    "group": "new_weapons_melee",
+    "items": [
+      "RUSTGUARD_SABRE",
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS",
+      "TOWER_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_rustguard_sabre",
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings",
+      "shield": "equip_shield_tower"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "rustguard_sabre_starwoven",
+    "group": "new_weapons_melee",
+    "items": [
+      "RUSTGUARD_SABRE",
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS",
+      "RUNED_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_rustguard_sabre",
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "shield": "equip_shield_runed"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "quarry_cleaver",
+    "group": "new_weapons",
+    "items": [
+      "QUARRY_CLEAVER"
+    ],
+    "options": {
+      "weapon": "equip_quarry_cleaver"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "quarry_cleaver_padded",
+    "group": "new_weapons_melee",
+    "items": [
+      "QUARRY_CLEAVER",
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS",
+      "BARK_BUCKLER"
+    ],
+    "options": {
+      "weapon": "equip_quarry_cleaver",
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings",
+      "shield": "equip_shield_bark_buckler"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "quarry_cleaver_marsh",
+    "group": "new_weapons_melee",
+    "items": [
+      "QUARRY_CLEAVER",
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS",
+      "WOOD_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_quarry_cleaver",
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings",
+      "shield": "equip_shield_wood"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "quarry_cleaver_acolyte",
+    "group": "new_weapons_melee",
+    "items": [
+      "QUARRY_CLEAVER",
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS",
+      "IRON_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_quarry_cleaver",
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings",
+      "shield": "equip_shield_iron"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "quarry_cleaver_ironwatch",
+    "group": "new_weapons_melee",
+    "items": [
+      "QUARRY_CLEAVER",
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES",
+      "STEEL_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_quarry_cleaver",
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves",
+      "shield": "equip_shield_steel"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "quarry_cleaver_dusktracker",
+    "group": "new_weapons_melee",
+    "items": [
+      "QUARRY_CLEAVER",
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS",
+      "TOWER_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_quarry_cleaver",
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings",
+      "shield": "equip_shield_tower"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "quarry_cleaver_starwoven",
+    "group": "new_weapons_melee",
+    "items": [
+      "QUARRY_CLEAVER",
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS",
+      "RUNED_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_quarry_cleaver",
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "shield": "equip_shield_runed"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "dawnsteel_longsword",
+    "group": "new_weapons",
+    "items": [
+      "DAWNSTEEL_LONGSWORD"
+    ],
+    "options": {
+      "weapon": "equip_dawnsteel_longsword"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "dawnsteel_longsword_padded",
+    "group": "new_weapons_melee",
+    "items": [
+      "DAWNSTEEL_LONGSWORD",
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS",
+      "BARK_BUCKLER"
+    ],
+    "options": {
+      "weapon": "equip_dawnsteel_longsword",
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings",
+      "shield": "equip_shield_bark_buckler"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "dawnsteel_longsword_marsh",
+    "group": "new_weapons_melee",
+    "items": [
+      "DAWNSTEEL_LONGSWORD",
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS",
+      "WOOD_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_dawnsteel_longsword",
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings",
+      "shield": "equip_shield_wood"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "dawnsteel_longsword_acolyte",
+    "group": "new_weapons_melee",
+    "items": [
+      "DAWNSTEEL_LONGSWORD",
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS",
+      "IRON_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_dawnsteel_longsword",
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings",
+      "shield": "equip_shield_iron"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "dawnsteel_longsword_ironwatch",
+    "group": "new_weapons_melee",
+    "items": [
+      "DAWNSTEEL_LONGSWORD",
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES",
+      "STEEL_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_dawnsteel_longsword",
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves",
+      "shield": "equip_shield_steel"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "dawnsteel_longsword_dusktracker",
+    "group": "new_weapons_melee",
+    "items": [
+      "DAWNSTEEL_LONGSWORD",
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS",
+      "TOWER_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_dawnsteel_longsword",
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings",
+      "shield": "equip_shield_tower"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "dawnsteel_longsword_starwoven",
+    "group": "new_weapons_melee",
+    "items": [
+      "DAWNSTEEL_LONGSWORD",
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS",
+      "RUNED_SHIELD"
+    ],
+    "options": {
+      "weapon": "equip_dawnsteel_longsword",
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "shield": "equip_shield_runed"
+    },
+    "style": "MELEE"
+  },
+  {
+    "name": "ash_shortbow",
+    "group": "new_weapons",
+    "items": [
+      "ASH_SHORTBOW"
+    ],
+    "options": {
+      "weapon": "equip_ash_shortbow"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "ash_shortbow_padded",
+    "group": "new_weapons_ranged",
+    "items": [
+      "ASH_SHORTBOW",
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_ash_shortbow",
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "ash_shortbow_marsh",
+    "group": "new_weapons_ranged",
+    "items": [
+      "ASH_SHORTBOW",
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_ash_shortbow",
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "ash_shortbow_acolyte",
+    "group": "new_weapons_ranged",
+    "items": [
+      "ASH_SHORTBOW",
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_ash_shortbow",
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "ash_shortbow_ironwatch",
+    "group": "new_weapons_ranged",
+    "items": [
+      "ASH_SHORTBOW",
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES"
+    ],
+    "options": {
+      "weapon": "equip_ash_shortbow",
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "ash_shortbow_dusktracker",
+    "group": "new_weapons_ranged",
+    "items": [
+      "ASH_SHORTBOW",
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_ash_shortbow",
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "ash_shortbow_starwoven",
+    "group": "new_weapons_ranged",
+    "items": [
+      "ASH_SHORTBOW",
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_ash_shortbow",
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "horn_recurve",
+    "group": "new_weapons",
+    "items": [
+      "HORN_RECURVE"
+    ],
+    "options": {
+      "weapon": "equip_horn_recurve"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "horn_recurve_padded",
+    "group": "new_weapons_ranged",
+    "items": [
+      "HORN_RECURVE",
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_horn_recurve",
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "horn_recurve_marsh",
+    "group": "new_weapons_ranged",
+    "items": [
+      "HORN_RECURVE",
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_horn_recurve",
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "horn_recurve_acolyte",
+    "group": "new_weapons_ranged",
+    "items": [
+      "HORN_RECURVE",
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_horn_recurve",
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "horn_recurve_ironwatch",
+    "group": "new_weapons_ranged",
+    "items": [
+      "HORN_RECURVE",
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES"
+    ],
+    "options": {
+      "weapon": "equip_horn_recurve",
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "horn_recurve_dusktracker",
+    "group": "new_weapons_ranged",
+    "items": [
+      "HORN_RECURVE",
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_horn_recurve",
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "horn_recurve_starwoven",
+    "group": "new_weapons_ranged",
+    "items": [
+      "HORN_RECURVE",
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_horn_recurve",
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "moonstring_longbow",
+    "group": "new_weapons",
+    "items": [
+      "MOONSTRING_LONGBOW"
+    ],
+    "options": {
+      "weapon": "equip_moonstring_longbow"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "moonstring_longbow_padded",
+    "group": "new_weapons_ranged",
+    "items": [
+      "MOONSTRING_LONGBOW",
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_moonstring_longbow",
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "moonstring_longbow_marsh",
+    "group": "new_weapons_ranged",
+    "items": [
+      "MOONSTRING_LONGBOW",
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_moonstring_longbow",
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "moonstring_longbow_acolyte",
+    "group": "new_weapons_ranged",
+    "items": [
+      "MOONSTRING_LONGBOW",
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_moonstring_longbow",
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "moonstring_longbow_ironwatch",
+    "group": "new_weapons_ranged",
+    "items": [
+      "MOONSTRING_LONGBOW",
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES"
+    ],
+    "options": {
+      "weapon": "equip_moonstring_longbow",
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "moonstring_longbow_dusktracker",
+    "group": "new_weapons_ranged",
+    "items": [
+      "MOONSTRING_LONGBOW",
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_moonstring_longbow",
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "moonstring_longbow_starwoven",
+    "group": "new_weapons_ranged",
+    "items": [
+      "MOONSTRING_LONGBOW",
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_moonstring_longbow",
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings"
+    },
+    "style": "RANGED"
+  },
+  {
+    "name": "emberwood_wand",
+    "group": "new_weapons",
+    "items": [
+      "EMBERWOOD_WAND"
+    ],
+    "options": {
+      "weapon": "equip_emberwood_wand"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "emberwood_wand_padded",
+    "group": "new_weapons_magic",
+    "items": [
+      "EMBERWOOD_WAND",
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_emberwood_wand",
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "emberwood_wand_marsh",
+    "group": "new_weapons_magic",
+    "items": [
+      "EMBERWOOD_WAND",
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_emberwood_wand",
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "emberwood_wand_acolyte",
+    "group": "new_weapons_magic",
+    "items": [
+      "EMBERWOOD_WAND",
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_emberwood_wand",
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "emberwood_wand_ironwatch",
+    "group": "new_weapons_magic",
+    "items": [
+      "EMBERWOOD_WAND",
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES"
+    ],
+    "options": {
+      "weapon": "equip_emberwood_wand",
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "emberwood_wand_dusktracker",
+    "group": "new_weapons_magic",
+    "items": [
+      "EMBERWOOD_WAND",
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_emberwood_wand",
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "emberwood_wand_starwoven",
+    "group": "new_weapons_magic",
+    "items": [
+      "EMBERWOOD_WAND",
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_emberwood_wand",
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "amberfocus_staff",
+    "group": "new_weapons",
+    "items": [
+      "AMBERFOCUS_STAFF"
+    ],
+    "options": {
+      "weapon": "equip_amberfocus_staff"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "amberfocus_staff_padded",
+    "group": "new_weapons_magic",
+    "items": [
+      "AMBERFOCUS_STAFF",
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_amberfocus_staff",
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "amberfocus_staff_marsh",
+    "group": "new_weapons_magic",
+    "items": [
+      "AMBERFOCUS_STAFF",
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_amberfocus_staff",
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "amberfocus_staff_acolyte",
+    "group": "new_weapons_magic",
+    "items": [
+      "AMBERFOCUS_STAFF",
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_amberfocus_staff",
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "amberfocus_staff_ironwatch",
+    "group": "new_weapons_magic",
+    "items": [
+      "AMBERFOCUS_STAFF",
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES"
+    ],
+    "options": {
+      "weapon": "equip_amberfocus_staff",
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "amberfocus_staff_dusktracker",
+    "group": "new_weapons_magic",
+    "items": [
+      "AMBERFOCUS_STAFF",
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_amberfocus_staff",
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "amberfocus_staff_starwoven",
+    "group": "new_weapons_magic",
+    "items": [
+      "AMBERFOCUS_STAFF",
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_amberfocus_staff",
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "astral_crook",
+    "group": "new_weapons",
+    "items": [
+      "ASTRAL_CROOK"
+    ],
+    "options": {
+      "weapon": "equip_astral_crook"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "astral_crook_padded",
+    "group": "new_weapons_magic",
+    "items": [
+      "ASTRAL_CROOK",
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_astral_crook",
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "astral_crook_marsh",
+    "group": "new_weapons_magic",
+    "items": [
+      "ASTRAL_CROOK",
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_astral_crook",
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "astral_crook_acolyte",
+    "group": "new_weapons_magic",
+    "items": [
+      "ASTRAL_CROOK",
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_astral_crook",
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "astral_crook_ironwatch",
+    "group": "new_weapons_magic",
+    "items": [
+      "ASTRAL_CROOK",
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES"
+    ],
+    "options": {
+      "weapon": "equip_astral_crook",
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "astral_crook_dusktracker",
+    "group": "new_weapons_magic",
+    "items": [
+      "ASTRAL_CROOK",
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_astral_crook",
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings"
+    },
+    "style": "MAGIC"
+  },
+  {
+    "name": "astral_crook_starwoven",
+    "group": "new_weapons_magic",
+    "items": [
+      "ASTRAL_CROOK",
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS"
+    ],
+    "options": {
+      "weapon": "equip_astral_crook",
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings"
+    },
+    "style": "MAGIC"
+  }
+]

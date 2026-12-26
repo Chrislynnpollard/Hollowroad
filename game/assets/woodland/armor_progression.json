@@ -1,0 +1,200 @@
+[
+  {
+    "name": "PADDED_COIF",
+    "level": 1,
+    "slot": "HEAD",
+    "code": 7,
+    "armor": 1,
+    "ranged": 0,
+    "magic": 0,
+    "price": 8,
+    "base": "LEATHER_CAP"
+  },
+  {
+    "name": "PADDED_VEST",
+    "level": 1,
+    "slot": "CHEST",
+    "code": 8,
+    "armor": 3,
+    "ranged": 0,
+    "magic": 0,
+    "price": 18,
+    "base": "CLOTH_CHEST_1"
+  },
+  {
+    "name": "PADDED_LEGGINGS",
+    "level": 1,
+    "slot": "LEGS",
+    "code": 8,
+    "armor": 2,
+    "ranged": 0,
+    "magic": 0,
+    "price": 12,
+    "base": "CLOTH_PANTS_1"
+  },
+  {
+    "name": "MARSH_HOOD",
+    "level": 10,
+    "slot": "HEAD",
+    "code": 8,
+    "armor": 2,
+    "ranged": 5,
+    "magic": 0,
+    "price": 35,
+    "base": "RANGER_HOOD"
+  },
+  {
+    "name": "MARSH_JACKET",
+    "level": 10,
+    "slot": "CHEST",
+    "code": 9,
+    "armor": 5,
+    "ranged": 5,
+    "magic": 0,
+    "price": 70,
+    "base": "SCAVENGER_VEST"
+  },
+  {
+    "name": "MARSH_LEGGINGS",
+    "level": 10,
+    "slot": "LEGS",
+    "code": 9,
+    "armor": 3,
+    "ranged": 4,
+    "magic": 0,
+    "price": 45,
+    "base": "TRAILWARDEN_LEGGINGS"
+  },
+  {
+    "name": "ACOLYTE_HOOD",
+    "level": 20,
+    "slot": "HEAD",
+    "code": 9,
+    "armor": 2,
+    "ranged": 0,
+    "magic": 10,
+    "price": 65,
+    "base": "RUNESTITCHED_HOOD"
+  },
+  {
+    "name": "ACOLYTE_ROBES",
+    "level": 20,
+    "slot": "CHEST",
+    "code": 10,
+    "armor": 5,
+    "ranged": 0,
+    "magic": 12,
+    "price": 130,
+    "base": "CLOTH_CHEST_3"
+  },
+  {
+    "name": "ACOLYTE_LEGGINGS",
+    "level": 20,
+    "slot": "LEGS",
+    "code": 10,
+    "armor": 3,
+    "ranged": 0,
+    "magic": 8,
+    "price": 85,
+    "base": "CLOTH_PANTS_3"
+  },
+  {
+    "name": "IRONWATCH_HELM",
+    "level": 35,
+    "slot": "HEAD",
+    "code": 10,
+    "armor": 6,
+    "ranged": 0,
+    "magic": 0,
+    "price": 160,
+    "base": "IRON_KETTLE_HELM"
+  },
+  {
+    "name": "IRONWATCH_MAIL",
+    "level": 35,
+    "slot": "CHEST",
+    "code": 11,
+    "armor": 11,
+    "ranged": 0,
+    "magic": 0,
+    "price": 320,
+    "base": "QUARRY_MAIL"
+  },
+  {
+    "name": "IRONWATCH_GREAVES",
+    "level": 35,
+    "slot": "LEGS",
+    "code": 11,
+    "armor": 6,
+    "ranged": 0,
+    "magic": 0,
+    "price": 210,
+    "base": "QUARRY_GREAVES"
+  },
+  {
+    "name": "DUSKTRACKER_HOOD",
+    "level": 50,
+    "slot": "HEAD",
+    "code": 11,
+    "armor": 4,
+    "ranged": 12,
+    "magic": 0,
+    "price": 260,
+    "base": "RANGER_HOOD"
+  },
+  {
+    "name": "DUSKTRACKER_JACKET",
+    "level": 50,
+    "slot": "CHEST",
+    "code": 12,
+    "armor": 8,
+    "ranged": 10,
+    "magic": 0,
+    "price": 520,
+    "base": "LEATHER_JACKET"
+  },
+  {
+    "name": "DUSKTRACKER_LEGGINGS",
+    "level": 50,
+    "slot": "LEGS",
+    "code": 12,
+    "armor": 6,
+    "ranged": 10,
+    "magic": 0,
+    "price": 340,
+    "base": "TRAILWARDEN_LEGGINGS"
+  },
+  {
+    "name": "STARWOVEN_HOOD",
+    "level": 70,
+    "slot": "HEAD",
+    "code": 12,
+    "armor": 4,
+    "ranged": 0,
+    "magic": 14,
+    "price": 400,
+    "base": "STARWOVEN_HOOD"
+  },
+  {
+    "name": "STARWOVEN_ROBES",
+    "level": 70,
+    "slot": "CHEST",
+    "code": 13,
+    "armor": 8,
+    "ranged": 0,
+    "magic": 16,
+    "price": 800,
+    "base": "STARWOVEN_ROBES"
+  },
+  {
+    "name": "STARWOVEN_LEGGINGS",
+    "level": 70,
+    "slot": "LEGS",
+    "code": 13,
+    "armor": 6,
+    "ranged": 0,
+    "magic": 10,
+    "price": 520,
+    "base": "STARWOVEN_LEGGINGS"
+  }
+]

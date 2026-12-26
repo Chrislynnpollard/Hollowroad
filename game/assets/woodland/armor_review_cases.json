@@ -1,0 +1,896 @@
+[
+  {
+    "name": "padded_plain",
+    "group": "armor_sets",
+    "items": [
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings"
+    }
+  },
+  {
+    "name": "padded_sword_shield",
+    "group": "armor_sword_shield",
+    "items": [
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS",
+      "RUNED_SWORD",
+      "TOWER_SHIELD"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "padded_bow",
+    "group": "armor_bow",
+    "items": [
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS",
+      "WAR_BOW"
+    ],
+    "style": "RANGED",
+    "axe": false,
+    "options": {
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings",
+      "weapon": "equip_bow_war"
+    }
+  },
+  {
+    "name": "padded_staff",
+    "group": "armor_staff",
+    "items": [
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS",
+      "ARCHMAGE_STAFF"
+    ],
+    "style": "MAGIC",
+    "axe": false,
+    "options": {
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings",
+      "weapon": "equip_staff_archmage"
+    }
+  },
+  {
+    "name": "padded_axe",
+    "group": "armor_axe",
+    "items": [
+      "PADDED_COIF",
+      "PADDED_VEST",
+      "PADDED_LEGGINGS"
+    ],
+    "style": "MELEE",
+    "axe": true,
+    "options": {
+      "head_item": "padded_coif",
+      "chest_item": "padded_vest",
+      "legs_item": "padded_leggings",
+      "weapon": "equip_axe_wood"
+    }
+  },
+  {
+    "name": "marsh_plain",
+    "group": "armor_sets",
+    "items": [
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings"
+    }
+  },
+  {
+    "name": "marsh_sword_shield",
+    "group": "armor_sword_shield",
+    "items": [
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS",
+      "RUNED_SWORD",
+      "TOWER_SHIELD"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "marsh_bow",
+    "group": "armor_bow",
+    "items": [
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS",
+      "WAR_BOW"
+    ],
+    "style": "RANGED",
+    "axe": false,
+    "options": {
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings",
+      "weapon": "equip_bow_war"
+    }
+  },
+  {
+    "name": "marsh_staff",
+    "group": "armor_staff",
+    "items": [
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS",
+      "ARCHMAGE_STAFF"
+    ],
+    "style": "MAGIC",
+    "axe": false,
+    "options": {
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings",
+      "weapon": "equip_staff_archmage"
+    }
+  },
+  {
+    "name": "marsh_axe",
+    "group": "armor_axe",
+    "items": [
+      "MARSH_HOOD",
+      "MARSH_JACKET",
+      "MARSH_LEGGINGS"
+    ],
+    "style": "MELEE",
+    "axe": true,
+    "options": {
+      "head_item": "marsh_hood",
+      "chest_item": "marsh_jacket",
+      "legs_item": "marsh_leggings",
+      "weapon": "equip_axe_wood"
+    }
+  },
+  {
+    "name": "acolyte_plain",
+    "group": "armor_sets",
+    "items": [
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings"
+    }
+  },
+  {
+    "name": "acolyte_sword_shield",
+    "group": "armor_sword_shield",
+    "items": [
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS",
+      "RUNED_SWORD",
+      "TOWER_SHIELD"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "acolyte_bow",
+    "group": "armor_bow",
+    "items": [
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS",
+      "WAR_BOW"
+    ],
+    "style": "RANGED",
+    "axe": false,
+    "options": {
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings",
+      "weapon": "equip_bow_war"
+    }
+  },
+  {
+    "name": "acolyte_staff",
+    "group": "armor_staff",
+    "items": [
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS",
+      "ARCHMAGE_STAFF"
+    ],
+    "style": "MAGIC",
+    "axe": false,
+    "options": {
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings",
+      "weapon": "equip_staff_archmage"
+    }
+  },
+  {
+    "name": "acolyte_axe",
+    "group": "armor_axe",
+    "items": [
+      "ACOLYTE_HOOD",
+      "ACOLYTE_ROBES",
+      "ACOLYTE_LEGGINGS"
+    ],
+    "style": "MELEE",
+    "axe": true,
+    "options": {
+      "head_item": "acolyte_hood",
+      "chest_item": "acolyte_robes",
+      "legs_item": "acolyte_leggings",
+      "weapon": "equip_axe_wood"
+    }
+  },
+  {
+    "name": "ironwatch_plain",
+    "group": "armor_sets",
+    "items": [
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves"
+    }
+  },
+  {
+    "name": "ironwatch_sword_shield",
+    "group": "armor_sword_shield",
+    "items": [
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES",
+      "RUNED_SWORD",
+      "TOWER_SHIELD"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "ironwatch_bow",
+    "group": "armor_bow",
+    "items": [
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES",
+      "WAR_BOW"
+    ],
+    "style": "RANGED",
+    "axe": false,
+    "options": {
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves",
+      "weapon": "equip_bow_war"
+    }
+  },
+  {
+    "name": "ironwatch_staff",
+    "group": "armor_staff",
+    "items": [
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES",
+      "ARCHMAGE_STAFF"
+    ],
+    "style": "MAGIC",
+    "axe": false,
+    "options": {
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves",
+      "weapon": "equip_staff_archmage"
+    }
+  },
+  {
+    "name": "ironwatch_axe",
+    "group": "armor_axe",
+    "items": [
+      "IRONWATCH_HELM",
+      "IRONWATCH_MAIL",
+      "IRONWATCH_GREAVES"
+    ],
+    "style": "MELEE",
+    "axe": true,
+    "options": {
+      "head_item": "ironwatch_helm",
+      "chest_item": "ironwatch_mail",
+      "legs_item": "ironwatch_greaves",
+      "weapon": "equip_axe_wood"
+    }
+  },
+  {
+    "name": "dusktracker_plain",
+    "group": "armor_sets",
+    "items": [
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings"
+    }
+  },
+  {
+    "name": "dusktracker_sword_shield",
+    "group": "armor_sword_shield",
+    "items": [
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS",
+      "RUNED_SWORD",
+      "TOWER_SHIELD"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "dusktracker_bow",
+    "group": "armor_bow",
+    "items": [
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS",
+      "WAR_BOW"
+    ],
+    "style": "RANGED",
+    "axe": false,
+    "options": {
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings",
+      "weapon": "equip_bow_war"
+    }
+  },
+  {
+    "name": "dusktracker_staff",
+    "group": "armor_staff",
+    "items": [
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS",
+      "ARCHMAGE_STAFF"
+    ],
+    "style": "MAGIC",
+    "axe": false,
+    "options": {
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings",
+      "weapon": "equip_staff_archmage"
+    }
+  },
+  {
+    "name": "dusktracker_axe",
+    "group": "armor_axe",
+    "items": [
+      "DUSKTRACKER_HOOD",
+      "DUSKTRACKER_JACKET",
+      "DUSKTRACKER_LEGGINGS"
+    ],
+    "style": "MELEE",
+    "axe": true,
+    "options": {
+      "head_item": "dusktracker_hood",
+      "chest_item": "dusktracker_jacket",
+      "legs_item": "dusktracker_leggings",
+      "weapon": "equip_axe_wood"
+    }
+  },
+  {
+    "name": "starwoven_plain",
+    "group": "armor_sets",
+    "items": [
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings"
+    }
+  },
+  {
+    "name": "starwoven_sword_shield",
+    "group": "armor_sword_shield",
+    "items": [
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS",
+      "RUNED_SWORD",
+      "TOWER_SHIELD"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_tower"
+    }
+  },
+  {
+    "name": "starwoven_bow",
+    "group": "armor_bow",
+    "items": [
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS",
+      "WAR_BOW"
+    ],
+    "style": "RANGED",
+    "axe": false,
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_bow_war"
+    }
+  },
+  {
+    "name": "starwoven_staff",
+    "group": "armor_staff",
+    "items": [
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS",
+      "ARCHMAGE_STAFF"
+    ],
+    "style": "MAGIC",
+    "axe": false,
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_staff_archmage"
+    }
+  },
+  {
+    "name": "starwoven_axe",
+    "group": "armor_axe",
+    "items": [
+      "STARWOVEN_HOOD",
+      "STARWOVEN_ROBES",
+      "STARWOVEN_LEGGINGS"
+    ],
+    "style": "MELEE",
+    "axe": true,
+    "options": {
+      "head_item": "starwoven_hood",
+      "chest_item": "starwoven_robes",
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_axe_wood"
+    }
+  },
+  {
+    "name": "mixed_padded_coif",
+    "group": "armor_mixed",
+    "items": [
+      "PADDED_COIF",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_MAIL",
+      "CHICKEN_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "padded_coif",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "cloth_chest_tier": 5,
+      "chicken_pants": true
+    }
+  },
+  {
+    "name": "mixed_padded_vest",
+    "group": "armor_mixed",
+    "items": [
+      "PADDED_VEST",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_HELM",
+      "LEATHER_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "chest_item": "padded_vest",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "quarry_helm": true,
+      "leather_pants": true
+    }
+  },
+  {
+    "name": "mixed_padded_leggings",
+    "group": "armor_mixed",
+    "items": [
+      "PADDED_LEGGINGS",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "CHICKEN_HAT",
+      "LEATHER_JACKET"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "legs_item": "padded_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "chicken_hat": true,
+      "cloth_chest_tier": 4
+    }
+  },
+  {
+    "name": "mixed_marsh_hood",
+    "group": "armor_mixed",
+    "items": [
+      "MARSH_HOOD",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_MAIL",
+      "CHICKEN_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "marsh_hood",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "cloth_chest_tier": 5,
+      "chicken_pants": true
+    }
+  },
+  {
+    "name": "mixed_marsh_jacket",
+    "group": "armor_mixed",
+    "items": [
+      "MARSH_JACKET",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_HELM",
+      "LEATHER_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "chest_item": "marsh_jacket",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "quarry_helm": true,
+      "leather_pants": true
+    }
+  },
+  {
+    "name": "mixed_marsh_leggings",
+    "group": "armor_mixed",
+    "items": [
+      "MARSH_LEGGINGS",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "CHICKEN_HAT",
+      "LEATHER_JACKET"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "legs_item": "marsh_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "chicken_hat": true,
+      "cloth_chest_tier": 4
+    }
+  },
+  {
+    "name": "mixed_acolyte_hood",
+    "group": "armor_mixed",
+    "items": [
+      "ACOLYTE_HOOD",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_MAIL",
+      "CHICKEN_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "acolyte_hood",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "cloth_chest_tier": 5,
+      "chicken_pants": true
+    }
+  },
+  {
+    "name": "mixed_acolyte_robes",
+    "group": "armor_mixed",
+    "items": [
+      "ACOLYTE_ROBES",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_HELM",
+      "LEATHER_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "chest_item": "acolyte_robes",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "quarry_helm": true,
+      "leather_pants": true
+    }
+  },
+  {
+    "name": "mixed_acolyte_leggings",
+    "group": "armor_mixed",
+    "items": [
+      "ACOLYTE_LEGGINGS",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "CHICKEN_HAT",
+      "LEATHER_JACKET"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "legs_item": "acolyte_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "chicken_hat": true,
+      "cloth_chest_tier": 4
+    }
+  },
+  {
+    "name": "mixed_ironwatch_helm",
+    "group": "armor_mixed",
+    "items": [
+      "IRONWATCH_HELM",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_MAIL",
+      "CHICKEN_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "ironwatch_helm",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "cloth_chest_tier": 5,
+      "chicken_pants": true
+    }
+  },
+  {
+    "name": "mixed_ironwatch_mail",
+    "group": "armor_mixed",
+    "items": [
+      "IRONWATCH_MAIL",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_HELM",
+      "LEATHER_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "chest_item": "ironwatch_mail",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "quarry_helm": true,
+      "leather_pants": true
+    }
+  },
+  {
+    "name": "mixed_ironwatch_greaves",
+    "group": "armor_mixed",
+    "items": [
+      "IRONWATCH_GREAVES",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "CHICKEN_HAT",
+      "LEATHER_JACKET"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "legs_item": "ironwatch_greaves",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "chicken_hat": true,
+      "cloth_chest_tier": 4
+    }
+  },
+  {
+    "name": "mixed_dusktracker_hood",
+    "group": "armor_mixed",
+    "items": [
+      "DUSKTRACKER_HOOD",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_MAIL",
+      "CHICKEN_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "dusktracker_hood",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "cloth_chest_tier": 5,
+      "chicken_pants": true
+    }
+  },
+  {
+    "name": "mixed_dusktracker_jacket",
+    "group": "armor_mixed",
+    "items": [
+      "DUSKTRACKER_JACKET",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_HELM",
+      "LEATHER_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "chest_item": "dusktracker_jacket",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "quarry_helm": true,
+      "leather_pants": true
+    }
+  },
+  {
+    "name": "mixed_dusktracker_leggings",
+    "group": "armor_mixed",
+    "items": [
+      "DUSKTRACKER_LEGGINGS",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "CHICKEN_HAT",
+      "LEATHER_JACKET"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "legs_item": "dusktracker_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "chicken_hat": true,
+      "cloth_chest_tier": 4
+    }
+  },
+  {
+    "name": "mixed_starwoven_hood",
+    "group": "armor_mixed",
+    "items": [
+      "STARWOVEN_HOOD",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_MAIL",
+      "CHICKEN_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "head_item": "starwoven_hood",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "cloth_chest_tier": 5,
+      "chicken_pants": true
+    }
+  },
+  {
+    "name": "mixed_starwoven_robes",
+    "group": "armor_mixed",
+    "items": [
+      "STARWOVEN_ROBES",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "QUARRY_HELM",
+      "LEATHER_PANTS"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "chest_item": "starwoven_robes",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "quarry_helm": true,
+      "leather_pants": true
+    }
+  },
+  {
+    "name": "mixed_starwoven_leggings",
+    "group": "armor_mixed",
+    "items": [
+      "STARWOVEN_LEGGINGS",
+      "RUNED_SWORD",
+      "RUNED_SHIELD",
+      "CHICKEN_HAT",
+      "LEATHER_JACKET"
+    ],
+    "style": "MELEE",
+    "axe": false,
+    "options": {
+      "legs_item": "starwoven_leggings",
+      "weapon": "equip_sword_runed",
+      "shield": "equip_shield_runed",
+      "chicken_hat": true,
+      "cloth_chest_tier": 4
+    }
+  }
+]

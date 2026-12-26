@@ -1,0 +1,360 @@
+{
+  "ordinary": [
+    {
+      "item": "GOLD",
+      "chance": 100,
+      "minimum": 4,
+      "maximum": 9
+    },
+    {
+      "item": "APPLE",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    }
+  ],
+  "boss": [
+    {
+      "item": "GOLD",
+      "chance": 100,
+      "minimum": 70,
+      "maximum": 110
+    },
+    {
+      "item": "HEALTH_POTION",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "STRENGTH_POTION",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "GREATER_HEALTH_POTION",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "FOCUS_TONIC",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    }
+  ],
+  "imp": [
+    {
+      "item": "GOLD",
+      "chance": 100,
+      "minimum": 3,
+      "maximum": 8
+    }
+  ],
+  "chicken": [
+    {
+      "item": "GOLD",
+      "chance": 35,
+      "minimum": 1,
+      "maximum": 1
+    }
+  ],
+  "quarry": [
+    {
+      "item": "GOLD",
+      "chance": 100,
+      "minimum": 95,
+      "maximum": 135
+    },
+    {
+      "item": "GREATER_HEALTH_POTION",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "FOCUS_TONIC",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "STEEL_SHIELD",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "STEEL_SWORD",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "QUARRY_HELM",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "QUARRY_MAIL",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "QUARRY_GREAVES",
+      "chance": 100,
+      "minimum": 1,
+      "maximum": 1
+    }
+  ],
+  "scavenger": [
+    {
+      "item": "SCAVENGER_VEST",
+      "chance": 12,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "TINLEAF_DIRK",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "REEDWHISTLE_BOW",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "DEWDROP_WAND",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "AMBERGUARD_COIF",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "AMBERGUARD_JACKET",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "AMBERGUARD_LEGGINGS",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    }
+  ],
+  "trailwarden": [
+    {
+      "item": "TRAILWARDEN_LEGGINGS",
+      "chance": 4,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "RIVET_MACE",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "BRIARHOOK_BOW",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "CINDERBUD_STAFF",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "BRIARHIDE_HOOD",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "BRIARHIDE_JACKET",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "BRIARHIDE_LEGGINGS",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    }
+  ],
+  "runekeeper": [
+    {
+      "item": "RUNEKEEPER_VESTMENTS",
+      "chance": 15,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "COPPERTHORN_SABRE",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "FOXTRAIL_RECURVE",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "GLOWCAP_CROOK",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "CANDLEGLOW_HOOD",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "CANDLEGLOW_ROBES",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "CANDLEGLOW_LEGGINGS",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    }
+  ],
+  "beetle": [
+    {
+      "item": "NEEDLEBARK_KNIFE",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "WILLOWISP_BOW",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "ACORN_WAND",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "FERNWEAVE_HOOD",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "FERNWEAVE_JACKET",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "FERNWEAVE_LEGGINGS",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    }
+  ],
+  "crab": [
+    {
+      "item": "PEBBLEHEAD_HAMMER",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "STAGHORN_BOW",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "FLINTROOT_STAFF",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "STONEPATCH_COIF",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "STONEPATCH_JACKET",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "STONEPATCH_LEGGINGS",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    }
+  ],
+  "sprout": [
+    {
+      "item": "RAINSTEEL_CUTLASS",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "SEDGE_RECURVE",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "MISTGLASS_CROOK",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "RAINTHREAD_HOOD",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "RAINTHREAD_ROBES",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "item": "RAINTHREAD_LEGGINGS",
+      "chance": 1,
+      "minimum": 1,
+      "maximum": 1
+    }
+  ]
+}

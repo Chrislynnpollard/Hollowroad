@@ -1,0 +1,6 @@
+{
+  "tool": "built-in image_gen",
+  "use_case": "stylized-concept",
+  "prompt": "Create a transparent 3 by 2 source sheet for a tiny 16-bit woodland fantasy RPG: a timber-braced mine entrance, wooden quarry crane, broken ore cart, copper-veined outcrop, stacked cut-stone blocks, and a weathered foreman notice board. Keep every object isolated, fully visible, consistently scaled, without characters, labels, text, shared shadows, antialiasing, or watermark.",
+  "output": "old_quarry_source.png"
+}

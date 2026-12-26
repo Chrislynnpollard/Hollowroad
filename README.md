@@ -71,9 +71,17 @@ with `huge_app.csv` require the save migration described in
 
 ## Build
 
-Open `hollow-road.code-workspace`, or use `./launch-workspace.sh`.
-The desktop shortcut **Hollow Road Workspace** opens this firmware project and
-the adjacent game source together in that workspace.
+Clone the complete repository and open `hollow-road.code-workspace` in VS Code.
+The `game/` directory contains the game source, development tools, tests, and art;
+no adjacent Idle Atom checkout is needed. It is an independent snapshot, not
+automatically synced with a separate Idle Atom repository. Logs, saves, and
+local development environments are not included.
+
+Install the PlatformIO IDE extension and allow it to install PlatformIO Core.
+Run **Cardputer: Build** from VS Code's Tasks menu or the workspace toolbar.
+The tasks use the default PlatformIO IDE environment under the current user's
+home directory on Windows, Linux, and macOS. If PlatformIO Core is installed
+elsewhere, use its CLI instead:
 
 ```sh
 pio run -e cardputer-hollowroad
@@ -81,6 +89,50 @@ pio run -e cardputer-hollowroad -t clean
 pio run -e cardputer-hollowroad -t upload
 ```
 
-The sole environment compiles the adjacent `~/Idle Atom/IdleAtom` source with pioarduino 55.03.37 and Arduino-ESP32 3.3.7. Download mode: switch off, hold G0, connect USB, release. Power-cycle after upload if the S3 remains in the ROM bootloader.
+The environment uses pioarduino 55.03.37 and Arduino-ESP32 3.3.7. First builds
+download the toolchain and libraries. On Windows, the default CLI path is
+`%USERPROFILE%\.platformio\penv\Scripts\platformio.exe`; use the PlatformIO
+terminal or the full path if `pio` is not on `PATH`.
+
+### Windows PlatformIO repair
+
+If PlatformIO reports `No module named 'idna'`, open PowerShell and repair the
+PlatformIO environment (not the project's game dependencies):
+
+```powershell
+& "$env:USERPROFILE\.platformio\penv\Scripts\python.exe" -m pip install --upgrade idna
+& "$env:USERPROFILE\.platformio\penv\Scripts\platformio.exe" --version
+```
+
+Restart VS Code and retry the build. If the Python executable or pip itself is
+broken, close VS Code, rename `%USERPROFILE%\.platformio\penv` to a backup name,
+then reopen VS Code and let the PlatformIO extension recreate its environment.
+Do not copy a Python virtual environment from another machine.
+
+### SD artwork and upload
+
+The game requires a microSD card with the matching
+`game/sdcard/hollowroad/equipment.pak` installed as
+`/hollowroad/equipment.pak`. Firmware upload does **not** copy it. Back up
+existing card saves before updating, and do not replace the card's whole
+`hollowroad` directory. On Windows, replace `E:` below with the actual SD
+drive letter:
+
+```powershell
+& "$env:USERPROFILE\.platformio\penv\Scripts\python.exe" game/tools/install_sd_art.py check
+New-Item -ItemType Directory -Force -Path "E:\hollowroad"
+Copy-Item game/sdcard/hollowroad/equipment.pak "E:\hollowroad\equipment.pak"
+& "$env:USERPROFILE\.platformio\penv\Scripts\python.exe" game/tools/install_sd_art.py check --card-root "E:\"
+```
+
+Safely eject the card after the check passes. On Linux, the checked installer
+can instead be run with `python3 game/tools/install_sd_art.py install --card-root
+/path/to/mounted/card`. The **Cardputer: Flash** task validates the bundled
+pack but does not check or install the copy on the card. Close serial monitors
+before flashing; the Linux flash script also pauses and restores the local
+`cardputer-recorder.service` if it is active.
+
+Download mode: switch off, hold G0, connect USB, release. Power-cycle after
+upload if the S3 remains in the ROM bootloader.
 
 See [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) for architecture and verification notes.

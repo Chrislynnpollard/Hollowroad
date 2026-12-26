@@ -1,0 +1,4 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Production pixel-art game sprite, a small medieval woodland bank exterior. Match the attached reference cottage's muted olive, charcoal, ochre and warm timber palette and crisp dark outlines. One isolated full building, three-quarter top-down RPG view, front door facing bottom of image, transparent background. Stout pale weathered stone lower walls, dark timber upper beams, blue charcoal slate roof, a single central dark arched door with brass edging, two small barred windows, an understated hanging circular gold coin emblem beside the door. Welcoming trustworthy frontier hamlet architecture, no text or letters. No ground plane, no cast shadow outside sprite, no people, no trees, no scenery. Compose the entire building centered with generous transparent margin, all roof and door visible. Intended to reduce to a 96x80 native sprite, so use bold readable forms and limited details."
+}

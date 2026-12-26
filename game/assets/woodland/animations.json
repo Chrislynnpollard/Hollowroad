@@ -1,0 +1,297 @@
+{
+  "hero": {
+    "melee": {
+      "south": {
+        "idle": [
+          "hero_melee_south_idle"
+        ],
+        "attack": [
+          "hero_melee_south_idle",
+          "hero_melee_south_attack",
+          "hero_melee_south_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      },
+      "west": {
+        "idle": [
+          "hero_melee_west_idle"
+        ],
+        "attack": [
+          "hero_melee_west_idle",
+          "hero_melee_west_attack",
+          "hero_melee_west_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      },
+      "east": {
+        "idle": [
+          "hero_melee_east_idle"
+        ],
+        "attack": [
+          "hero_melee_east_idle",
+          "hero_melee_east_attack",
+          "hero_melee_east_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      },
+      "north": {
+        "idle": [
+          "hero_melee_north_idle"
+        ],
+        "attack": [
+          "hero_melee_north_idle",
+          "hero_melee_north_attack",
+          "hero_melee_north_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      }
+    },
+    "ranged": {
+      "south": {
+        "idle": [
+          "hero_ranged_south_idle"
+        ],
+        "attack": [
+          "hero_ranged_south_idle",
+          "hero_ranged_south_attack",
+          "hero_ranged_south_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      },
+      "west": {
+        "idle": [
+          "hero_ranged_west_idle"
+        ],
+        "attack": [
+          "hero_ranged_west_idle",
+          "hero_ranged_west_attack",
+          "hero_ranged_west_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      },
+      "east": {
+        "idle": [
+          "hero_ranged_east_idle"
+        ],
+        "attack": [
+          "hero_ranged_east_idle",
+          "hero_ranged_east_attack",
+          "hero_ranged_east_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      },
+      "north": {
+        "idle": [
+          "hero_ranged_north_idle"
+        ],
+        "attack": [
+          "hero_ranged_north_idle",
+          "hero_ranged_north_attack",
+          "hero_ranged_north_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      }
+    },
+    "magic": {
+      "south": {
+        "idle": [
+          "hero_magic_south_idle"
+        ],
+        "attack": [
+          "hero_magic_south_idle",
+          "hero_magic_south_attack",
+          "hero_magic_south_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      },
+      "west": {
+        "idle": [
+          "hero_magic_west_idle"
+        ],
+        "attack": [
+          "hero_magic_west_idle",
+          "hero_magic_west_attack",
+          "hero_magic_west_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      },
+      "east": {
+        "idle": [
+          "hero_magic_east_idle"
+        ],
+        "attack": [
+          "hero_magic_east_idle",
+          "hero_magic_east_attack",
+          "hero_magic_east_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      },
+      "north": {
+        "idle": [
+          "hero_magic_north_idle"
+        ],
+        "attack": [
+          "hero_magic_north_idle",
+          "hero_magic_north_attack",
+          "hero_magic_north_idle"
+        ],
+        "attack_ms": [
+          80,
+          140,
+          100
+        ],
+        "walk": null
+      }
+    }
+  },
+  "wood_rat": {
+    "south": {
+      "idle": [
+        "rat_south_idle"
+      ],
+      "walk": [
+        "rat_south_idle",
+        "rat_south_walk"
+      ],
+      "walk_ms": [
+        180,
+        180
+      ],
+      "bite": [
+        "rat_south_idle",
+        "rat_south_bite",
+        "rat_south_idle"
+      ],
+      "bite_ms": [
+        100,
+        140,
+        160
+      ]
+    },
+    "west": {
+      "idle": [
+        "rat_west_idle"
+      ],
+      "walk": [
+        "rat_west_idle",
+        "rat_west_walk"
+      ],
+      "walk_ms": [
+        180,
+        180
+      ],
+      "bite": [
+        "rat_west_idle",
+        "rat_west_bite",
+        "rat_west_idle"
+      ],
+      "bite_ms": [
+        100,
+        140,
+        160
+      ]
+    },
+    "east": {
+      "idle": [
+        "rat_east_idle"
+      ],
+      "walk": [
+        "rat_east_idle",
+        "rat_east_walk"
+      ],
+      "walk_ms": [
+        180,
+        180
+      ],
+      "bite": [
+        "rat_east_idle",
+        "rat_east_bite",
+        "rat_east_idle"
+      ],
+      "bite_ms": [
+        100,
+        140,
+        160
+      ]
+    },
+    "north": {
+      "idle": [
+        "rat_north_idle"
+      ],
+      "walk": [
+        "rat_north_idle",
+        "rat_north_walk"
+      ],
+      "walk_ms": [
+        180,
+        180
+      ],
+      "bite": [
+        "rat_north_idle",
+        "rat_north_bite",
+        "rat_north_idle"
+      ],
+      "bite_ms": [
+        100,
+        140,
+        160
+      ]
+    }
+  },
+  "notes": "Hero walk frames are not supplied. Attack arrays are presentation poses, not hit timing or projectile directions. Engine owns gameplay."
+}

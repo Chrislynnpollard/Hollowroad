@@ -1,0 +1,603 @@
+{
+  "bracken_verge": {
+    "chunk": [
+      0,
+      -3
+    ],
+    "stage": "verge",
+    "merchant_exterior": "cabin_ruined",
+    "yards": [
+      [
+        480,
+        280,
+        65,
+        55
+      ],
+      [
+        192,
+        520,
+        60,
+        55
+      ]
+    ],
+    "notes": "T3 approach: mostly woodland, a few worked verges and abandoned road supplies.",
+    "props": [
+      {
+        "id": "prop_301",
+        "asset": "frontier_trail_marker",
+        "x": 316,
+        "y": 212
+      },
+      {
+        "id": "prop_302",
+        "asset": "frontier_broken_wheel",
+        "x": 452,
+        "y": 292
+      },
+      {
+        "id": "prop_303",
+        "asset": "frontier_abandoned_bedroll",
+        "x": 482,
+        "y": 316
+      },
+      {
+        "id": "prop_304",
+        "asset": "frontier_stone_cairn",
+        "x": 304,
+        "y": 522
+      },
+      {
+        "id": "prop_305",
+        "asset": "frontier_rustic_fence",
+        "x": 144,
+        "y": 506
+      },
+      {
+        "id": "prop_306",
+        "asset": "frontier_kitchen_garden",
+        "x": 196,
+        "y": 534
+      },
+      {
+        "id": "prop_307",
+        "asset": "frontier_milestone",
+        "x": 316,
+        "y": 142
+      },
+      {
+        "id": "prop_308",
+        "asset": "frontier_grain_sacks",
+        "x": 470,
+        "y": 260
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 17
+      },
+      {
+        "slot": 1,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 15
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 17
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level_bonus": 15
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 17
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level_bonus": 15
+      },
+      {
+        "slot": 6,
+        "enemy": "thorn_beetle",
+        "level_bonus": 9
+      },
+      {
+        "slot": 7,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 15
+      }
+    ]
+  },
+  "mossgate_farmsteads": {
+    "chunk": [
+      1,
+      -3
+    ],
+    "stage": "farms",
+    "merchant_exterior": "frontier_thatch_cottage",
+    "yards": [
+      [
+        448,
+        284,
+        80,
+        75
+      ],
+      [
+        176,
+        512,
+        72,
+        72
+      ],
+      [
+        488,
+        550,
+        75,
+        65
+      ]
+    ],
+    "notes": "T3 middle approach: small farmsteads, mixed earth and broken cobbles, kitchen gardens between old trees.",
+    "props": [
+      {
+        "id": "prop_301",
+        "asset": "frontier_slate_cottage",
+        "x": 480,
+        "y": 278
+      },
+      {
+        "id": "prop_302",
+        "asset": "frontier_kitchen_garden",
+        "x": 440,
+        "y": 322
+      },
+      {
+        "id": "prop_303",
+        "asset": "frontier_rustic_fence",
+        "x": 404,
+        "y": 364
+      },
+      {
+        "id": "prop_304",
+        "asset": "frontier_thatch_cottage",
+        "x": 176,
+        "y": 496
+      },
+      {
+        "id": "prop_305",
+        "asset": "frontier_haystack",
+        "x": 140,
+        "y": 542
+      },
+      {
+        "id": "prop_306",
+        "asset": "frontier_grain_sacks",
+        "x": 208,
+        "y": 534
+      },
+      {
+        "id": "prop_307",
+        "asset": "frontier_handcart",
+        "x": 484,
+        "y": 552
+      },
+      {
+        "id": "prop_308",
+        "asset": "frontier_lantern_post",
+        "x": 330,
+        "y": 142
+      },
+      {
+        "id": "prop_309",
+        "asset": "frontier_stone_cairn",
+        "x": 356,
+        "y": 390
+      },
+      {
+        "id": "prop_310",
+        "asset": "frontier_milestone",
+        "x": 300,
+        "y": 522
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 17
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level_bonus": 15
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level_bonus": 17
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 15
+      },
+      {
+        "slot": 4,
+        "enemy": "carrion_hawk",
+        "level_bonus": 17
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level_bonus": 15
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 9
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level_bonus": 15
+      }
+    ]
+  },
+  "mossgate_market": {
+    "chunk": [
+      2,
+      -3
+    ],
+    "stage": "hamlet",
+    "merchant_exterior": "frontier_wayside_inn",
+    "yards": [
+      [
+        280,
+        280,
+        130,
+        100
+      ],
+      [
+        448,
+        288,
+        75,
+        80
+      ],
+      [
+        184,
+        512,
+        82,
+        75
+      ],
+      [
+        496,
+        540,
+        80,
+        70
+      ],
+      [
+        368,
+        450,
+        68,
+        70
+      ]
+    ],
+    "notes": "Mossgate destination: safe civic square, Wayfarer monument, teal acorn standards at the west gate, Wayfarer Inn, a real bank and shops. Wild encounters stay on the outskirts.",
+    "props": [
+      {
+        "id": "prop_301",
+        "asset": "frontier_open_smithy",
+        "x": 488,
+        "y": 282
+      },
+      {
+        "id": "prop_302",
+        "asset": "frontier_market_stall",
+        "x": 176,
+        "y": 320
+      },
+      {
+        "id": "prop_303",
+        "asset": "frontier_village_well",
+        "x": 348,
+        "y": 330
+      },
+      {
+        "id": "prop_304",
+        "asset": "frontier_barrel_crate",
+        "x": 458,
+        "y": 324
+      },
+      {
+        "id": "prop_305",
+        "asset": "frontier_bank",
+        "x": 144,
+        "y": 498
+      },
+      {
+        "id": "prop_306",
+        "asset": "frontier_kitchen_garden",
+        "x": 160,
+        "y": 546
+      },
+      {
+        "id": "prop_307",
+        "asset": "frontier_notice_board",
+        "x": 318,
+        "y": 220
+      },
+      {
+        "id": "prop_308",
+        "asset": "frontier_lantern_post",
+        "x": 352,
+        "y": 370
+      },
+      {
+        "id": "prop_309",
+        "asset": "frontier_market_stall",
+        "x": 472,
+        "y": 538
+      },
+      {
+        "id": "prop_310",
+        "asset": "frontier_handcart",
+        "x": 512,
+        "y": 582
+      },
+      {
+        "id": "prop_311",
+        "asset": "frontier_palisade_gate",
+        "x": 88,
+        "y": 168
+      },
+      {
+        "id": "prop_312",
+        "asset": "frontier_lantern_post",
+        "x": 322,
+        "y": 142
+      },
+      {
+        "id": "prop_313",
+        "asset": "frontier_grain_sacks",
+        "x": 488,
+        "y": 574
+      },
+      {
+        "id": "prop_314",
+        "asset": "frontier_rustic_fence",
+        "x": 192,
+        "y": 566
+      },
+      {
+        "id": "prop_315",
+        "asset": "mossgate_wayfarer_monument",
+        "x": 368,
+        "y": 470
+      },
+      {
+        "id": "prop_316",
+        "asset": "mossgate_town_banner",
+        "x": 112,
+        "y": 142
+      },
+      {
+        "id": "prop_317",
+        "asset": "mossgate_town_banner",
+        "x": 112,
+        "y": 204
+      },
+      {
+        "id": "prop_318",
+        "asset": "mossgate_inn_sign",
+        "x": 310,
+        "y": 268
+      },
+      {
+        "id": "prop_319",
+        "asset": "mossgate_flower_planter",
+        "x": 368,
+        "y": 392
+      }
+    ],
+    "bank_building": {
+      "foot": [
+        144,
+        498
+      ],
+      "door": [
+        144,
+        516
+      ]
+    },
+    "destination": {
+      "sanctuary": [
+        100,
+        190,
+        550,
+        610
+      ],
+      "arrival": [
+        304,
+        300
+      ],
+      "monument": [
+        368,
+        470
+      ],
+      "monument_approach": [
+        390,
+        490
+      ]
+    },
+    "encounter_positions": [
+      [
+        600,
+        560
+      ],
+      [
+        610,
+        426
+      ],
+      [
+        560,
+        96
+      ],
+      [
+        72,
+        360
+      ],
+      [
+        280,
+        72
+      ],
+      [
+        696,
+        168
+      ],
+      [
+        504,
+        712
+      ],
+      [
+        584,
+        72
+      ]
+    ],
+    "clearings": [
+      [
+        330,
+        400,
+        230,
+        220
+      ],
+      [
+        100,
+        168,
+        75,
+        75
+      ]
+    ],
+    "residents": [
+      [
+        136,
+        244,
+        0,
+        2
+      ],
+      [
+        200,
+        336,
+        1,
+        1
+      ],
+      [
+        516,
+        310,
+        2,
+        3
+      ]
+    ],
+    "resident_patrols": [
+      [
+        [
+          136,
+          244
+        ],
+        [
+          136,
+          270
+        ],
+        [
+          200,
+          270
+        ],
+        [
+          220,
+          270
+        ],
+        [
+          220,
+          244
+        ]
+      ],
+      [
+        [
+          200,
+          336
+        ],
+        [
+          280,
+          336
+        ]
+      ],
+      [
+        [
+          516,
+          310
+        ],
+        [
+          516,
+          340
+        ],
+        [
+          516,
+          380
+        ],
+        [
+          480,
+          380
+        ],
+        [
+          480,
+          320
+        ]
+      ]
+    ],
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 16
+      },
+      {
+        "slot": 1,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 16
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 18
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level_bonus": 15
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 17
+      },
+      {
+        "slot": 5,
+        "enemy": "wood_rat",
+        "level_bonus": 14
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 9
+      },
+      {
+        "slot": 7,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 15
+      }
+    ]
+  }
+}

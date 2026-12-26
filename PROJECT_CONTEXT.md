@@ -1,5 +1,16 @@
 # Hollow Road Cardputer context
 
+## Portable repository (2026-12-26)
+
+The firmware now builds from the `game/` snapshot in this repository rather
+than an adjacent Idle Atom checkout. The snapshot includes that checkout's
+current tracked and untracked source, development tools, tests, and art; its
+Git history, local environments, logs, and SD saves are excluded. Its base
+commit was `f3486e23f7087b33de664bd4c612e0c7622e3573`, with subsequent local
+changes included. The matching SD artwork is `game/sdcard/hollowroad/equipment.pak`.
+The older entries below are historical and may describe the former layout.
+See the root README for portable build and SD installation instructions.
+
 ## Two graveyard enemy types (2026-12-25, not flashed)
 
 User clarification: retain a slow enemy and add a separate fast, wide-search

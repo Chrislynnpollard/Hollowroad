@@ -1,0 +1,101 @@
+[
+  {
+    "name": "RUSTGUARD_SABRE",
+    "slot": "SWORD",
+    "code": 9,
+    "power": 3,
+    "delay": 800,
+    "ranged": 0,
+    "magic": 0,
+    "level": 10,
+    "price": 45
+  },
+  {
+    "name": "QUARRY_CLEAVER",
+    "slot": "SWORD",
+    "code": 10,
+    "power": 5,
+    "delay": 1450,
+    "ranged": 0,
+    "magic": 0,
+    "level": 35,
+    "price": 220
+  },
+  {
+    "name": "DAWNSTEEL_LONGSWORD",
+    "slot": "SWORD",
+    "code": 11,
+    "power": 6,
+    "delay": 1150,
+    "ranged": 0,
+    "magic": 0,
+    "level": 70,
+    "price": 700
+  },
+  {
+    "name": "ASH_SHORTBOW",
+    "slot": "BOW",
+    "code": 8,
+    "power": 2,
+    "delay": 850,
+    "ranged": 6,
+    "magic": 0,
+    "level": 10,
+    "price": 50
+  },
+  {
+    "name": "HORN_RECURVE",
+    "slot": "BOW",
+    "code": 9,
+    "power": 4,
+    "delay": 1150,
+    "ranged": 8,
+    "magic": 0,
+    "level": 35,
+    "price": 240
+  },
+  {
+    "name": "MOONSTRING_LONGBOW",
+    "slot": "BOW",
+    "code": 10,
+    "power": 5,
+    "delay": 1350,
+    "ranged": 10,
+    "magic": 0,
+    "level": 70,
+    "price": 740
+  },
+  {
+    "name": "EMBERWOOD_WAND",
+    "slot": "STAFF",
+    "code": 8,
+    "power": 2,
+    "delay": 1000,
+    "ranged": 0,
+    "magic": 4,
+    "level": 10,
+    "price": 50
+  },
+  {
+    "name": "AMBERFOCUS_STAFF",
+    "slot": "STAFF",
+    "code": 9,
+    "power": 4,
+    "delay": 1400,
+    "ranged": 0,
+    "magic": 7,
+    "level": 35,
+    "price": 240
+  },
+  {
+    "name": "ASTRAL_CROOK",
+    "slot": "STAFF",
+    "code": 10,
+    "power": 5,
+    "delay": 1350,
+    "ranged": 0,
+    "magic": 10,
+    "level": 70,
+    "price": 740
+  }
+]

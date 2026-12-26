@@ -1,0 +1,1180 @@
+{
+  "frostroot_watch": {
+    "chunk": [
+      -3,
+      -3
+    ],
+    "stage": "verge",
+    "theme": "ruins",
+    "notes": "A wind-cut corner watch where broken cairns mark the outer trail.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 24
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level_bonus": 21
+      },
+      {
+        "slot": 2,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 21
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level_bonus": 22
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level_bonus": 22
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 16
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 14
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level_bonus": 20
+      }
+    ]
+  },
+  "windscar_pass": {
+    "chunk": [
+      -2,
+      -3
+    ],
+    "stage": "verge",
+    "theme": "quarry",
+    "notes": "A stony northern pass scattered with old wheels and worked rock.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 22
+      },
+      {
+        "slot": 1,
+        "enemy": "burrow_crab",
+        "level_bonus": 20
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 22
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 20
+      },
+      {
+        "slot": 4,
+        "enemy": "burrow_crab",
+        "level_bonus": 22
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level_bonus": 20
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 14
+      },
+      {
+        "slot": 7,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 20
+      }
+    ]
+  },
+  "bracken_crown": {
+    "chunk": [
+      -1,
+      -3
+    ],
+    "stage": "verge",
+    "theme": "hunters",
+    "notes": "High bracken and sparse hunter shelters overlook the north road.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 20
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level_bonus": 18
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level_bonus": 20
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 18
+      },
+      {
+        "slot": 4,
+        "enemy": "thorn_beetle",
+        "level_bonus": 20
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level_bonus": 18
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 12
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level_bonus": 18
+      }
+    ]
+  },
+  "bracken_verge": {
+    "chunk": [
+      0,
+      -3
+    ],
+    "stage": "verge",
+    "theme": "road",
+    "detailed": true
+  },
+  "mossgate_farmsteads": {
+    "chunk": [
+      1,
+      -3
+    ],
+    "stage": "farms",
+    "theme": "farm",
+    "detailed": true
+  },
+  "mossgate_market": {
+    "chunk": [
+      2,
+      -3
+    ],
+    "stage": "hamlet",
+    "theme": "town",
+    "detailed": true
+  },
+  "eastgate_bluffs": {
+    "chunk": [
+      3,
+      -3
+    ],
+    "stage": "hamlet",
+    "theme": "ruins",
+    "notes": "The east gate fades into old walls and lantern-marked bluffs.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 22
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level_bonus": 23
+      },
+      {
+        "slot": 2,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 23
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level_bonus": 18
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level_bonus": 19
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 21
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 14
+      },
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "level_bonus": 19
+      }
+    ]
+  },
+  "copperleaf_road": {
+    "chunk": [
+      3,
+      -2
+    ],
+    "stage": "farms",
+    "theme": "road",
+    "notes": "A broad trade road with abandoned carts and stacked supplies.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 18
+      },
+      {
+        "slot": 1,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 21
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 19
+      },
+      {
+        "slot": 3,
+        "enemy": "bristle_boar",
+        "level_bonus": 14
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 15
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level_bonus": 19
+      },
+      {
+        "slot": 6,
+        "enemy": "thorn_beetle",
+        "level_bonus": 14
+      },
+      {
+        "slot": 7,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 16
+      }
+    ]
+  },
+  "rainbarrow_fields": {
+    "chunk": [
+      3,
+      -1
+    ],
+    "stage": "farms",
+    "theme": "farm",
+    "notes": "Rain-dark fields and kitchen plots lie beyond Mossgate's reach.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 18
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level_bonus": 21
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level_bonus": 19
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 14
+      },
+      {
+        "slot": 4,
+        "enemy": "carrion_hawk",
+        "level_bonus": 15
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level_bonus": 19
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 14
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level_bonus": 16
+      }
+    ]
+  },
+  "sunken_mile": {
+    "chunk": [
+      3,
+      0
+    ],
+    "stage": "verge",
+    "theme": "wetland",
+    "notes": "The eastern road sinks into pools, reeds, and mossy stone.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 18
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level_bonus": 21
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level_bonus": 19
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 14
+      },
+      {
+        "slot": 4,
+        "enemy": "mossback_toad",
+        "level_bonus": 15
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 19
+      },
+      {
+        "slot": 6,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 14
+      },
+      {
+        "slot": 7,
+        "enemy": "burrow_crab",
+        "level_bonus": 16
+      }
+    ]
+  },
+  "emberreed_fen": {
+    "chunk": [
+      3,
+      1
+    ],
+    "stage": "verge",
+    "theme": "wetland",
+    "notes": "Rust-colored reeds crowd a damp trail through the outer fen.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 18
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level_bonus": 21
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level_bonus": 19
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 14
+      },
+      {
+        "slot": 4,
+        "enemy": "mossback_toad",
+        "level_bonus": 15
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 19
+      },
+      {
+        "slot": 6,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 14
+      },
+      {
+        "slot": 7,
+        "enemy": "burrow_crab",
+        "level_bonus": 16
+      }
+    ]
+  },
+  "ashgrove_march": {
+    "chunk": [
+      3,
+      2
+    ],
+    "stage": "verge",
+    "theme": "hunters",
+    "notes": "Lean-tos and wicker traps dot a long ash-shadowed march.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 19
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level_bonus": 22
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level_bonus": 20
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 15
+      },
+      {
+        "slot": 4,
+        "enemy": "thorn_beetle",
+        "level_bonus": 16
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level_bonus": 20
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 15
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level_bonus": 17
+      }
+    ]
+  },
+  "cinderwatch_corner": {
+    "chunk": [
+      3,
+      3
+    ],
+    "stage": "verge",
+    "theme": "ruins",
+    "notes": "A remote corner watch survives as moss wall and cold cairn.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 24
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level_bonus": 24
+      },
+      {
+        "slot": 2,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 21
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level_bonus": 17
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level_bonus": 17
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 17
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 20
+      },
+      {
+        "slot": 7,
+        "enemy": "white_tusk",
+        "level_bonus": 20
+      }
+    ]
+  },
+  "southbarrow_downs": {
+    "chunk": [
+      2,
+      3
+    ],
+    "stage": "farms",
+    "theme": "farm",
+    "notes": "Open downs hold hay, garden plots, and abandoned grain sacks.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 22
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level_bonus": 22
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level_bonus": 18
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 18
+      },
+      {
+        "slot": 4,
+        "enemy": "carrion_hawk",
+        "level_bonus": 13
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level_bonus": 14
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 18
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level_bonus": 11
+      }
+    ]
+  },
+  "redfern_heath": {
+    "chunk": [
+      1,
+      3
+    ],
+    "stage": "verge",
+    "theme": "heath",
+    "notes": "Red fern and berry scrub spread across the southern heath.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 22
+      },
+      {
+        "slot": 1,
+        "enemy": "thorn_beetle",
+        "level_bonus": 22
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level_bonus": 18
+      },
+      {
+        "slot": 3,
+        "enemy": "carrion_hawk",
+        "level_bonus": 18
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 13
+      },
+      {
+        "slot": 5,
+        "enemy": "thorn_beetle",
+        "level_bonus": 14
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level_bonus": 18
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level_bonus": 11
+      }
+    ]
+  },
+  "longmeadow_reach": {
+    "chunk": [
+      0,
+      3
+    ],
+    "stage": "farms",
+    "theme": "farm",
+    "notes": "A long meadow road passes scattered smallholdings and hay.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 22
+      },
+      {
+        "slot": 1,
+        "enemy": "bristle_boar",
+        "level_bonus": 22
+      },
+      {
+        "slot": 2,
+        "enemy": "thorn_beetle",
+        "level_bonus": 18
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 18
+      },
+      {
+        "slot": 4,
+        "enemy": "carrion_hawk",
+        "level_bonus": 13
+      },
+      {
+        "slot": 5,
+        "enemy": "bristle_boar",
+        "level_bonus": 14
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 18
+      },
+      {
+        "slot": 7,
+        "enemy": "slateback_wolf",
+        "level_bonus": 11
+      }
+    ]
+  },
+  "duskroot_fields": {
+    "chunk": [
+      -1,
+      3
+    ],
+    "stage": "farms",
+    "theme": "heath",
+    "notes": "Worked fields give way to dark roots and rough herb ground.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 22
+      },
+      {
+        "slot": 1,
+        "enemy": "thorn_beetle",
+        "level_bonus": 22
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level_bonus": 18
+      },
+      {
+        "slot": 3,
+        "enemy": "carrion_hawk",
+        "level_bonus": 18
+      },
+      {
+        "slot": 4,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 13
+      },
+      {
+        "slot": 5,
+        "enemy": "thorn_beetle",
+        "level_bonus": 14
+      },
+      {
+        "slot": 6,
+        "enemy": "slateback_wolf",
+        "level_bonus": 18
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level_bonus": 11
+      }
+    ]
+  },
+  "blackbriar_verge": {
+    "chunk": [
+      -2,
+      3
+    ],
+    "stage": "verge",
+    "theme": "hunters",
+    "notes": "Black briar closes around a trail used by hunters and thieves.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 23
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level_bonus": 23
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level_bonus": 19
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 19
+      },
+      {
+        "slot": 4,
+        "enemy": "thorn_beetle",
+        "level_bonus": 14
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level_bonus": 15
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 19
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level_bonus": 12
+      }
+    ]
+  },
+  "westwall_thicket": {
+    "chunk": [
+      -3,
+      3
+    ],
+    "stage": "verge",
+    "theme": "ruins",
+    "notes": "Dense growth swallows the last stones of the western wall.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 26
+      },
+      {
+        "slot": 1,
+        "enemy": "carrion_hawk",
+        "level_bonus": 21
+      },
+      {
+        "slot": 2,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 21
+      },
+      {
+        "slot": 3,
+        "enemy": "burrow_crab",
+        "level_bonus": 22
+      },
+      {
+        "slot": 4,
+        "enemy": "slateback_wolf",
+        "level_bonus": 16
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 16
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 18
+      },
+      {
+        "slot": 7,
+        "enemy": "white_tusk",
+        "level_bonus": 19
+      }
+    ]
+  },
+  "old_quarry_road": {
+    "chunk": [
+      -3,
+      2
+    ],
+    "stage": "verge",
+    "theme": "quarry",
+    "notes": "Worked terraces climb toward Slatehook's sealed mine while Foreman Mara keeps the lower yard.",
+    "props": [
+      {
+        "id": "prop_004",
+        "asset": "quarry_foreman_board",
+        "x": 408,
+        "y": 244
+      },
+      {
+        "id": "prop_048",
+        "asset": "quarry_broken_ore_cart",
+        "x": 438,
+        "y": 302
+      },
+      {
+        "id": "prop_073",
+        "asset": "quarry_cut_stone_stack",
+        "x": 502,
+        "y": 330
+      },
+      {
+        "id": "prop_084",
+        "asset": "quarry_copper_outcrop",
+        "x": 152,
+        "y": 438
+      },
+      {
+        "id": "prop_093",
+        "asset": "quarry_quarry_crane",
+        "x": 604,
+        "y": 438
+      },
+      {
+        "id": "prop_191",
+        "asset": "quarry_copper_outcrop",
+        "x": 652,
+        "y": 202
+      },
+      {
+        "id": "prop_237",
+        "asset": "quarry_cut_stone_stack",
+        "x": 650,
+        "y": 588
+      },
+      {
+        "id": "prop_252",
+        "asset": "quarry_copper_outcrop",
+        "x": 250,
+        "y": 676
+      },
+      {
+        "id": "prop_296",
+        "asset": "quarry_mine_entrance",
+        "x": 584,
+        "y": 140,
+        "landmark": "slatehook_mine"
+      },
+      {
+        "id": "prop_297",
+        "asset": "town_resident_1_south",
+        "x": 344,
+        "y": 246,
+        "landmark": "foreman_mara"
+      },
+      {
+        "id": "prop_298",
+        "asset": "quarry_broken_ore_cart",
+        "x": 584,
+        "y": 552
+      },
+      {
+        "id": "prop_299",
+        "asset": "quarry_copper_outcrop",
+        "x": 112,
+        "y": 578
+      }
+    ],
+    "encounters": [
+      {
+        "slot": 7,
+        "enemy": "great_grizzly",
+        "x": 520,
+        "y": 188,
+        "level_bonus": 15,
+        "activation_radius": 52,
+        "leash_radius": 96
+      },
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 23
+      },
+      {
+        "slot": 1,
+        "enemy": "burrow_crab",
+        "level_bonus": 18
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 18
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 21
+      },
+      {
+        "slot": 4,
+        "enemy": "burrow_crab",
+        "level_bonus": 18
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level_bonus": 13
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 15
+      }
+    ]
+  },
+  "mossfen_crossing": {
+    "chunk": [
+      -3,
+      1
+    ],
+    "stage": "verge",
+    "theme": "wetland",
+    "notes": "Cattails and shallow pools crowd a moss-covered crossing.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 23
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level_bonus": 18
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level_bonus": 18
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 21
+      },
+      {
+        "slot": 4,
+        "enemy": "mossback_toad",
+        "level_bonus": 18
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 12
+      },
+      {
+        "slot": 6,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 15
+      },
+      {
+        "slot": 7,
+        "enemy": "burrow_crab",
+        "level_bonus": 11
+      }
+    ]
+  },
+  "ravenwood_edge": {
+    "chunk": [
+      -3,
+      0
+    ],
+    "stage": "verge",
+    "theme": "hunters",
+    "notes": "A dark woodland edge carries signs of camps and old traps.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 24
+      },
+      {
+        "slot": 1,
+        "enemy": "slateback_wolf",
+        "level_bonus": 19
+      },
+      {
+        "slot": 2,
+        "enemy": "bristle_boar",
+        "level_bonus": 19
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 22
+      },
+      {
+        "slot": 4,
+        "enemy": "thorn_beetle",
+        "level_bonus": 19
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level_bonus": 13
+      },
+      {
+        "slot": 6,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 16
+      },
+      {
+        "slot": 7,
+        "enemy": "bristle_boar",
+        "level_bonus": 12
+      }
+    ]
+  },
+  "coldwater_trail": {
+    "chunk": [
+      -3,
+      -1
+    ],
+    "stage": "verge",
+    "theme": "wetland",
+    "notes": "Cold pools and fern-covered stone break the western trail.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 23
+      },
+      {
+        "slot": 1,
+        "enemy": "mossback_toad",
+        "level_bonus": 18
+      },
+      {
+        "slot": 2,
+        "enemy": "burrow_crab",
+        "level_bonus": 18
+      },
+      {
+        "slot": 3,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 21
+      },
+      {
+        "slot": 4,
+        "enemy": "mossback_toad",
+        "level_bonus": 18
+      },
+      {
+        "slot": 5,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 12
+      },
+      {
+        "slot": 6,
+        "enemy": "mistcap_sprout",
+        "level_bonus": 15
+      },
+      {
+        "slot": 7,
+        "enemy": "burrow_crab",
+        "level_bonus": 11
+      }
+    ]
+  },
+  "slatewind_rise": {
+    "chunk": [
+      -3,
+      -2
+    ],
+    "stage": "verge",
+    "theme": "quarry",
+    "notes": "Slate shelves and trail cairns rise toward the northern corner.",
+    "encounters": [
+      {
+        "slot": 0,
+        "enemy": "wood_rat",
+        "level_bonus": 26
+      },
+      {
+        "slot": 1,
+        "enemy": "burrow_crab",
+        "level_bonus": 21
+      },
+      {
+        "slot": 2,
+        "enemy": "carrion_hawk",
+        "level_bonus": 21
+      },
+      {
+        "slot": 3,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 24
+      },
+      {
+        "slot": 4,
+        "enemy": "burrow_crab",
+        "level_bonus": 21
+      },
+      {
+        "slot": 5,
+        "enemy": "slateback_wolf",
+        "level_bonus": 15
+      },
+      {
+        "slot": 6,
+        "enemy": "carrion_hawk",
+        "level_bonus": 18
+      },
+      {
+        "slot": 7,
+        "enemy": "hedge_scavenger",
+        "level_bonus": 14
+      }
+    ]
+  }
+}
