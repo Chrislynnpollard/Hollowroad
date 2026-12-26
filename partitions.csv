@@ -1,0 +1,9 @@
+# Cardputer 8 MB: preserve app/filesystem offsets; reserve 128 KB for hero saves.
+# Existing huge_app devices need their NVS copied from 0x9000 to 0x400000
+# before installing this table. See PROJECT_CONTEXT.md; do not erase saves.
+# Name,   Type, SubType, Offset,   Size, Flags
+otadata,  data, ota,     0xe000,   0x2000,
+app0,     app,  ota_0,   0x10000,  0x300000,
+spiffs,   data, spiffs,  0x310000, 0xe0000,
+coredump, data, coredump,0x3f0000, 0x10000,
+nvs,      data, nvs,     0x400000, 0x20000,

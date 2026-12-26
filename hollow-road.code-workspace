@@ -1,0 +1,58 @@
+{
+  "folders": [
+    {
+      "name": "hollow-road-cardputer",
+      "path": "."
+    },
+    {
+      "name": "Hollow Road",
+      "path": "../../Idle Atom/IdleAtom"
+    }
+  ],
+  "settings": {
+    "platformio-ide.activateProjectOnTextEditorChange": false,
+    "platformio-ide.autoOpenPlatformIOIniFile": true,
+    "platformio-ide.showEditorTitleShortcuts": true,
+    "platformio-ide.toolbar": [
+      {
+        "text": "$(check) Build Cardputer",
+        "tooltip": "Build Hollow Road for Cardputer",
+        "commands": [
+          {
+            "id": "workbench.action.tasks.runTask",
+            "args": "Cardputer: Build"
+          }
+        ]
+      },
+      {
+        "text": "$(arrow-right) Flash Cardputer",
+        "tooltip": "Flash Cardputer (automatically pauses/restores recorder)",
+        "commands": [
+          {
+            "id": "workbench.action.tasks.runTask",
+            "args": "Cardputer: Flash"
+          }
+        ]
+      }
+    ],
+    "files.associations": {
+      "*.ino": "cpp"
+    },
+    "files.exclude": {
+      ".pio": true
+    },
+    "search.exclude": {
+      "reference/**": false,
+      ".pio/**": true
+    },
+    "files.watcherExclude": {
+      "**/.pio/**": true,
+      "**/reference/**": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "platformio.platformio-ide"
+    ]
+  }
+}
